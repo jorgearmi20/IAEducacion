@@ -1,0 +1,1913 @@
+<!DOCTYPE html>
+<html lang="es" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notas vivas: Diagnóstico de 4 problemas del Área 1 (ODS 4) · Convocatoria UTMACH–UNEMI</title>
+  <meta name="description" content="Notas de trabajo del 13 de diciembre de 2026 para que el grupo UTMACH–UNEMI compare cuatro frentes del Área 1 (ODS 4) frente a la rúbrica de la convocatoria conjunta I+D+i.">
+  <meta name="theme-color" content="#102e36">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23102e36' width='32' height='32'/%3E%3Crect fill='%23f4f0e6' x='6' y='8' width='4' height='16'/%3E%3Crect fill='%23f4f0e6' x='14' y='12' width='4' height='12'/%3E%3Crect fill='%23f4f0e6' x='22' y='6' width='4' height='18'/%3E%3C/svg%3E">
+  <script>document.documentElement.classList.replace("no-js","js");</script>
+  <style>
+    :root {
+      --paper: #f3efe6;
+      --surface: #fffdf8;
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --faint: #857c70;
+      --line: #e3d8c8;
+      --line-strong: #d0c3ae;
+      --teal: #0f4c5c;
+      --teal-ink: #0c3d4a;
+      --teal-soft: #e5f2f4;
+      --header: #102e36;
+      --clay: #8c3820;
+      --clay-soft: #f8ece6;
+      --gold: #7a5b1e;
+      --gold-soft: #f7f1e2;
+      --green: #1c5c3e;
+      --green-soft: #e6f3ec;
+      --navy: #24324a;
+      --navy-soft: #e8edf4;
+      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+      --sans: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --shadow: 0 10px 30px rgba(16, 46, 54, .05);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 4.6rem; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 1.02rem;
+      line-height: 1.55;
+    }
+    a { color: var(--teal-ink); text-underline-offset: .16em; }
+    a:hover { color: var(--clay); }
+    :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    .skip {
+      position: absolute; left: .8rem; top: -4rem;
+      background: var(--surface); color: var(--ink);
+      padding: .5rem .8rem; z-index: 30;
+    }
+    .skip:focus { top: .8rem; }
+    .wrap { width: min(1120px, calc(100% - 2rem)); margin-inline: auto; }
+    .site-header {
+      background: var(--header);
+      color: #f6f1e7;
+      padding: 1.6rem 0 1.35rem;
+    }
+    .site-header a { color: #f6f1e7; }
+    .eyebrow {
+      margin: 0 0 .35rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      font-size: .74rem;
+      font-weight: 700;
+      color: #d5ebe8;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 560;
+      font-size: clamp(1.7rem, 3vw, 2.45rem);
+      line-height: 1.15;
+      letter-spacing: -.02em;
+      margin: 0 0 .45rem;
+    }
+    .deck { margin: 0; max-width: 62ch; color: #e7dfd2; font-size: 1.02rem; }
+    .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+    .chip {
+      border: 1px solid rgba(246, 241, 231, .28);
+      border-radius: 999px;
+      padding: .32rem .7rem;
+      font-size: .84rem;
+      line-height: 1.35;
+    }
+    .chip strong { font-weight: 650; }
+    .chip-alert { background: #8c3820; border-color: #8c3820; color: #fffaf6; }
+    .header-row { display: flex; justify-content: space-between; gap: 1rem; align-items: flex-start; }
+    .print-btn, .text-btn {
+      font: 600 .88rem/1 var(--sans);
+      background: transparent;
+      color: #f6f1e7;
+      border: 1px solid rgba(246, 241, 231, .4);
+      border-radius: 999px;
+      padding: .55rem .85rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .print-btn:hover, .text-btn:hover { background: rgba(255,255,255,.08); }
+    .for-whom { margin: .85rem 0 0; color: #d9d0c3; font-size: .92rem; }
+    .nav {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(243, 239, 230, .94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(8px);
+    }
+    .nav-bar { display: flex; align-items: stretch; gap: .25rem; }
+    .tablist { display: flex; gap: .15rem; overflow-x: auto; align-items: stretch; flex: 1; min-width: 0; }
+    .nav-links { display: flex; align-items: stretch; margin-left: auto; }
+    .tab-panel, .fixed { scroll-margin-top: 0; }
+    .tablist button, .nav-anchor {
+      appearance: none;
+      background: transparent;
+      border: 0;
+      border-bottom: 2px solid transparent;
+      color: var(--muted);
+      font: 650 .92rem/1.2 var(--sans);
+      padding: .9rem .85rem;
+      white-space: nowrap;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .tablist button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--teal); }
+    .nav-anchor { color: var(--teal-ink); }
+    main { padding: 1.4rem 0 3rem; }
+    .tab-panel { display: block; }
+    .js .tab-panel { display: none; }
+    .js .tab-panel.is-active { display: block; }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+      font-weight: 560;
+      letter-spacing: -.02em;
+      line-height: 1.2;
+      margin: 0 0 .4rem;
+    }
+    h3 {
+      font-family: var(--serif);
+      font-size: 1.28rem;
+      font-weight: 560;
+      margin: 1.6rem 0 .45rem;
+    }
+    h4 { font-size: 1rem; margin: 0 0 .35rem; }
+    .lede { font-family: var(--serif); font-size: 1.14rem; line-height: 1.45; max-width: 68ch; margin-top: 0; }
+    .prose { max-width: 70ch; }
+    .prose p, .prose li { margin: .45rem 0; }
+    .kicker {
+      display: block;
+      font-family: var(--sans);
+      font-size: .75rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--teal);
+      font-weight: 750;
+      margin-bottom: .25rem;
+    }
+    .subnav { display: flex; flex-wrap: wrap; gap: .4rem .7rem; margin: .8rem 0 1rem; font-size: .9rem; }
+    .grid-facts, .grid-cards, .chart-grid, .stat-grid {
+      display: grid; gap: .75rem;
+    }
+    .grid-facts { grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin: 1rem 0; }
+    .fact, .card, .stat, .chart, .callout, .table-scroll, .panel-block {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+    }
+    .fact { padding: .8rem .9rem; }
+    .fact span { display: block; color: var(--muted); font-size: .78rem; letter-spacing: .04em; text-transform: uppercase; font-weight: 700; }
+    .fact strong { display: block; margin-top: .2rem; font-size: .98rem; font-weight: 650; }
+    .grid-cards { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 1rem 0 1.2rem; }
+    .card { padding: 1rem 1rem .9rem; display: flex; flex-direction: column; gap: .45rem; }
+    .card .num {
+      font-family: var(--serif);
+      font-size: 1.7rem;
+      letter-spacing: -.03em;
+      line-height: 1.1;
+    }
+    .card p { margin: 0; color: var(--muted); font-size: .92rem; }
+    .card a.more { margin-top: auto; font-weight: 700; font-size: .9rem; }
+    .callout { padding: .85rem 1rem; margin: .9rem 0; border-left: 4px solid var(--teal); }
+    .callout p { margin: .3rem 0; }
+    .callout.caution { border-left-color: var(--clay); background: #fffaf7; }
+    .callout.hypothesis { border-left-color: var(--gold); background: #fffdf8; }
+    .callout.method { border-left-color: var(--navy); }
+    .callout .label {
+      font-size: .75rem; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--teal-ink);
+    }
+    .callout.caution .label { color: var(--clay); }
+    .callout.hypothesis .label { color: var(--gold); }
+    .steps { margin: .4rem 0 .2rem; padding-left: 1.2rem; }
+    .steps li { margin: .28rem 0; }
+    .stat-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); margin: .8rem 0; }
+    .stat { padding: .9rem 1rem; }
+    .stat b {
+      display: block;
+      font-family: var(--serif);
+      font-size: 1.85rem;
+      font-weight: 560;
+      letter-spacing: -.03em;
+      line-height: 1;
+    }
+    .stat span { display: block; margin-top: .35rem; color: var(--muted); font-size: .88rem; }
+    .chart-grid { grid-template-columns: 1fr; }
+    .chart { padding: 1rem 1rem 1.05rem; }
+    .chart header p, .chart .scale { margin: .15rem 0 .7rem; color: var(--muted); font-size: .86rem; }
+    .chart-grid.two { }
+    .bars { display: flex; flex-direction: column; gap: .42rem; }
+    .bar-row {
+      display: grid;
+      grid-template-columns: minmax(6.2rem, 10.5rem) minmax(0, 1fr) auto;
+      gap: .55rem;
+      align-items: center;
+      font-size: .88rem;
+    }
+    .bar-label { color: var(--ink); }
+    .bar-value { font-variant-numeric: tabular-nums; font-weight: 650; white-space: nowrap; }
+    .track { display: block; height: .7rem; background: #efe6d8; border-radius: 999px; overflow: hidden; }
+    .fill {
+      display: block; height: 100%;
+      width: calc(var(--v) / var(--max) * 100%);
+      background: var(--teal);
+      border-radius: 999px;
+      min-width: 0;
+    }
+    .fill.alt { background: #1a6b7a; }
+    .fill.warn { background: var(--clay); }
+    .fill.gold { background: #a07a32; }
+    .fill.zero { width: 0; }
+    .bar-group { margin-bottom: .7rem; }
+    .bar-group-label { margin: .15rem 0 .3rem; font-size: .8rem; font-weight: 750; letter-spacing: .04em; text-transform: uppercase; color: var(--faint); }
+    .legend { display: flex; flex-wrap: wrap; gap: .45rem .8rem; margin-top: .7rem; color: var(--muted); font-size: .82rem; }
+    .swatch { display: inline-block; width: .7rem; height: .7rem; border-radius: 2px; margin-right: .3rem; vertical-align: -1px; }
+    .swatch.teal { background: var(--teal); }
+    .swatch.alt { background: #1a6b7a; }
+    .swatch.clay { background: var(--clay); }
+    .swatch.gold { background: #a07a32; }
+    figure.chart { margin: 0; }
+    .svg-scroll { overflow-x: auto; }
+    svg.series { width: 100%; height: auto; display: block; min-width: 640px; }
+    .table-scroll { overflow-x: auto; margin: .7rem 0 1rem; }
+    table { width: 100%; border-collapse: collapse; font-size: .9rem; min-width: 760px; }
+    caption {
+      text-align: left; font-weight: 700; padding: .85rem .9rem .2rem; caption-side: top;
+    }
+    th, td { text-align: left; vertical-align: top; padding: .55rem .7rem; border-top: 1px solid var(--line); }
+    thead th {
+      font-size: .75rem; letter-spacing: .04em; text-transform: uppercase; color: var(--muted);
+      background: #faf6ef;
+    }
+    tbody tr:hover { background: #fbf7f1; }
+    tbody tr[data-tipo~="prensa"] { background: #fff8f5; }
+    td.num, th.num { font-variant-numeric: tabular-nums; }
+    td:first-child { white-space: nowrap; }
+    .tag {
+      display: inline-block;
+      border-radius: 999px;
+      padding: .12rem .45rem;
+      font-size: .72rem;
+      font-weight: 750;
+      letter-spacing: .02em;
+      margin: .1rem .15rem .1rem 0;
+      white-space: nowrap;
+    }
+    .tag-oficial { background: var(--green-soft); color: var(--green); }
+    .tag-inst { background: var(--teal-soft); color: var(--teal-ink); }
+    .tag-acad { background: var(--navy-soft); color: var(--navy); }
+    .tag-prensa { background: var(--clay-soft); color: var(--clay); }
+    .tag-calc { background: var(--gold-soft); color: var(--gold); }
+    .tag-hip { background: var(--gold-soft); color: var(--gold); }
+    .filters { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; margin: .4rem 0 .2rem; }
+    .filters button {
+      font: 650 .8rem/1 var(--sans);
+      border: 1px solid var(--line-strong);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 999px;
+      padding: .4rem .65rem;
+      cursor: pointer;
+    }
+    .filters button[aria-pressed="true"] { background: var(--teal); color: white; border-color: var(--teal); }
+    .filter-count { color: var(--muted); font-size: .82rem; margin-left: .2rem; }
+    .hypo td { font-size: .88rem; }
+    .fixed { margin-top: 1.5rem; }
+    .checklist { padding-left: 1.15rem; }
+    .checklist li { margin: .35rem 0; }
+    footer.site {
+      border-top: 1px solid var(--line);
+      padding: 1.3rem 0 2rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+    .print-only { display: none; }
+    .src-list { padding-left: 1.1rem; }
+    .src-list li { margin: .35rem 0; }
+    @media (min-width: 860px) {
+      .chart-grid.two { grid-template-columns: 1fr 1fr; }
+      .span-2 { grid-column: 1 / -1; }
+    }
+    @media (max-width: 720px) {
+      html { scroll-padding-top: 7.4rem; }
+      .nav-bar { flex-direction: column; align-items: stretch; }
+      .nav-links { margin-left: 0; justify-content: flex-start; border-top: 1px solid var(--line); }
+      .header-row { flex-direction: column; }
+      .bar-row {
+        grid-template-columns: 1fr auto;
+        grid-template-areas: "label value" "track track";
+      }
+      .bar-label { grid-area: label; }
+      .bar-value { grid-area: value; }
+      .track { grid-area: track; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+    @media print {
+      :root { --paper: white; --surface: white; }
+      body { background: white; font-size: 10.5pt; }
+      .skip, .nav, .filters, .subnav, .print-btn, .no-print { display: none !important; }
+      .print-only { display: block; }
+      .site-header { background: white; color: black; padding: 0 0 .6rem; }
+      .site-header a, .deck, .for-whom, .eyebrow { color: black; }
+      .chip, .chip-alert { background: white; color: black; border-color: #999; }
+      .js .tab-panel { display: block !important; }
+      .tab-panel { break-before: page; }
+      #comparar { break-before: auto; }
+      #criterios, #pendientes { break-before: page; }
+      a { color: black; text-decoration: none; }
+      a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; word-break: break-all; }
+      .fact, .card, .stat, .chart, .callout, .table-scroll, .panel-block { box-shadow: none; }
+      svg.series { min-width: 0; }
+      .svg-scroll { overflow: visible; }
+      tbody tr[hidden] { display: table-row !important; }
+      thead th, th, td { position: static !important; }
+      .chart, .callout, .card, .stat { break-inside: avoid; }
+      h2, h3 { break-after: avoid; }
+      * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <div>
+        <p class="eyebrow">Notas vivas</p>
+        <h1>Diagnóstico de 4 problemas del Área 1 (ODS 4)</h1>
+        <p class="deck">Convocatoria conjunta UTMACH–UNEMI I+D+i «Tecnologías e inteligencia artificial para el desarrollo sostenible». Convenio Específico UTMACH Nro. 2025-ESPECÍFICO-18.</p>
+        <ul class="chips">
+          <li class="chip">Actualización: <time datetime="2026-12-13"><strong>13 de diciembre de 2026</strong></time></li>
+          <li class="chip">Estado: <strong>En revisión por el grupo de investigación UTMACH–UNEMI</strong></li>
+          <li class="chip chip-alert">Cierre: <time datetime="2026-12-31"><strong>31 de diciembre de 2026</strong></time> — faltan 18 días</li>
+        </ul>
+        <p class="for-whom">Para Jorge Luis Armijos Carrión, Director UTMACH, y el grupo de investigación binacional. Preparado por PAIDEIA como respaldo de trabajo. No es una postulación ni una comunicación oficial de la UTMACH o de la UNEMI.</p>
+      </div>
+      <button type="button" class="print-btn" id="btn-print">Imprimir para la reunión</button>
+    </div>
+  </header>
+  <nav class="nav" aria-label="Secciones">
+    <div class="wrap nav-bar">
+      <div class="tablist" role="tablist" aria-label="Vistas del diagnóstico">
+        <button type="button" role="tab" id="tab-comparar" data-tab="comparar" aria-controls="comparar" aria-selected="true" tabindex="0">Comparar</button>
+        <button type="button" role="tab" id="tab-frente-1" data-tab="frente-1" aria-controls="frente-1" aria-selected="false" tabindex="-1">1 · Deserción</button>
+        <button type="button" role="tab" id="tab-frente-2" data-tab="frente-2" aria-controls="frente-2" aria-selected="false" tabindex="-1">2 · Inclusión</button>
+        <button type="button" role="tab" id="tab-frente-3" data-tab="frente-3" aria-controls="frente-3" aria-selected="false" tabindex="-1">3 · Personalización</button>
+        <button type="button" role="tab" id="tab-frente-4" data-tab="frente-4" aria-controls="frente-4" aria-selected="false" tabindex="-1">4 · Competencias e IA</button>
+      </div>
+      <div class="nav-links">
+        <a class="nav-anchor" href="#criterios">Criterios</a>
+        <a class="nav-anchor" href="#pendientes">Por verificar</a>
+      </div>
+    </div>
+  </nav>
+  <p class="print-only wrap">Impresión de las notas vivas del 13 de diciembre de 2026. Incluye la vista comparativa, los cuatro frentes, los criterios de decisión y las fuentes pendientes. Los días restantes (18) están contados a esa fecha.</p>
+  <main id="contenido" class="wrap">
+
+    <section class="tab-panel is-active" id="comparar" data-panel="comparar" role="tabpanel" aria-labelledby="tab-comparar">
+      <h2><span class="kicker">Vista comparativa</span>Cuatro frentes, una rúbrica, una elección</h2>
+      <p class="lede">El grupo tiene que elegir un frente del Área 1 antes del cierre. Esta vista pone lado a lado la evidencia ya reunida, la rúbrica de pares externos y los productos mínimos. La valoración cualitativa es una hipótesis de trabajo para calibrar en la reunión: no suma puntos y no anticipa el mínimo de 80/100.</p>
+
+      <div class="grid-facts">
+        <div class="fact"><span>Área</span><strong>1. Educación de calidad y formación humana · ODS 4</strong></div>
+        <div class="fact"><span>Duración</span><strong>24 a 36 meses</strong></div>
+        <div class="fact"><span>Presupuesto referencial</span><strong>Hasta USD 100.000,00</strong></div>
+        <div class="fact"><span>Elegibilidad</span><strong>Promedio de pares ≥ 80,00 / 100</strong></div>
+        <div class="fact"><span>Apertura estimada</span><strong>1 de diciembre de 2026</strong></div>
+        <div class="fact"><span>Resultados definitivos</span><strong>26 de febrero de 2027 (fecha estimada)</strong></div>
+      </div>
+
+      <div class="callout method">
+        <p class="label">Cómo usar esta página en la reunión</p>
+        <ol class="steps">
+          <li>Leer las cuatro tarjetas y la hipótesis frente a la rúbrica, sin convertirla en puntaje.</li>
+          <li>Abrir el frente a stress-test y filtrar la tabla: lo marcado «Prensa · verificar» no entra en la propuesta hasta abrir la fuente primaria.</li>
+          <li>Leer los gráficos solo dentro de la serie que cada figura declara. La serie Senescyt y la serie CES van aparte.</li>
+          <li>Cerrar con los <a href="#criterios">criterios de decisión</a> y las <a href="#pendientes">fuentes pendientes</a>.</li>
+        </ol>
+      </div>
+
+      <div class="callout caution">
+        <p class="label">Reglas de lectura (obligatorias)</p>
+        <p>Solo constan cifras leídas en la fuente indicada. Las etiquetas son: Oficial (entidad pública o multilateral), Institucional (rendición de cuentas UTMACH o UNEMI), Académico, Prensa (hay que verificar el original antes de citar) y Cálculo propio (aritmética sobre cifras verificadas, con fórmula).</p>
+        <p>La deserción de primer año de Senescyt en 2023 (corte SIIES 28/09/2021, serie 2015–2019, provisional) y la del CES en 2025 (cortes SIIES 2024 y 2025, serie 2015–2023) traen valores distintos para los mismos años por reprocesamiento de bases. Se reportan por separado. El Censo 2022 (dificultad funcional «mucha o total») y los registros de matrícula con discapacidad no son la misma definición: la comparación es indicativa, no una tasa de cobertura. La permanencia UTMACH (iniciaron en t−1 frente a matriculados en t) no equivale a la retención oficial del SIIES.</p>
+      </div>
+
+      <h3>Resumen ejecutivo</h3>
+      <div class="grid-cards">
+        <article class="card">
+          <h4>Frente 1 · Deserción y rezago</h4>
+          <p class="num">21,51 %</p>
+          <p>Deserción de primer año en universidades y escuelas politécnicas en 2023, serie CES. El CES la describe estable en torno al 21 % entre 2015 y 2023, con 2020 como año atípico (16,91 %). En UTMACH la razón de permanencia interna cayó a 71,82 % en 2023-24 y volvió a 84,65 % en 2024-25.</p>
+          <p>Cautela: no citar 21,51 % como deserción de UTMACH. La serie Senescyt 2019 da 18,38 % en el total y 13,8 % en universidades públicas.</p>
+          <a class="more" href="#frente-1">Abrir el frente 1</a>
+        </article>
+        <article class="card">
+          <h4>Frente 2 · Inclusión y NEE</h4>
+          <p class="num">0,64 %</p>
+          <p>Peso de la matrícula con discapacidad en las UEP en 2023 (5.364 de 841.403). UTMACH registra el mismo 0,64 % en 2025 (104 de 16.295). En grado UNEMI, 1,39 % y 1,48 % en los dos semestres de 2025. En los grupos de 15 a 29 años el Censo 2022 está alrededor del 3 %; la tabla también lista 30-34 años en 3,0 %.</p>
+          <p>Cautela: definiciones distintas. Es señal de subrepresentación, no tasa de cobertura.</p>
+          <a class="more" href="#frente-2">Abrir el frente 2</a>
+        </article>
+        <article class="card">
+          <h4>Frente 3 · Personalización</h4>
+          <p class="num">49 %</p>
+          <p>Docentes de Ecuador en nivel básico de la competencia «personalización» (BID, autoevaluación, 9.118 docentes, 2021–2024). En el área pedagogía, 35 % alcanza el nivel básico. En UNEMI, el grado en línea fue 62,1 % y 60,6 % de la matrícula en los dos semestres de 2025.</p>
+          <p>Cautela: no hay estadística oficial directa de carga de evaluación formativa. Es el frente con la base más indirecta. El 40 % de reprobación en nivelación es prensa.</p>
+          <a class="more" href="#frente-3">Abrir el frente 3</a>
+        </article>
+        <article class="card">
+          <h4>Frente 4 · Competencias e IA</h4>
+          <p class="num">2,1 %</p>
+          <p>Analfabetismo digital nacional de 15 a 49 años en julio de 2025 (11,5 % en 2016). El problema documentado ya no es «falta de acceso» en general: se desplaza a competencias docentes, gobernanza del uso de IA y brechas rurales y de ingreso (computadora en hogares rurales: 16,2 %).</p>
+          <p>Cautela: no hay estadística oficial nacional de competencias de IA. Las cifras de docentes ecuatorianos provienen de muestras no censales.</p>
+          <a class="more" href="#frente-4">Abrir el frente 4</a>
+        </article>
+      </div>
+
+      <h3>Qué se puede citar hoy y qué no</h3>
+      <div class="table-scroll">
+        <table>
+          <caption>Lectura de citabilidad al 13 de diciembre de 2026. No es un ranking.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Frente</th>
+              <th scope="col">Ancla citable (oficial o institucional)</th>
+              <th scope="col">Dejar fuera hasta abrir la fuente primaria</th>
+              <th scope="col">Dato interno que condiciona la propuesta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">1. Deserción y rezago</th>
+              <td>Serie CES 2015–2023; permanencia y matrícula UTMACH; nivelación y matrícula UNEMI; desagregaciones Senescyt 2019, citadas como serie distinta.</td>
+              <td>Ecuavisa (20,46 % y «al menos 150 000»); Teleamazonas (26,30 % en 2015 a 20,46 % en 2023); Expreso (reprobación de «40 %» en nivelación 2022).</td>
+              <td>Retención oficial SIIES por carrera, modalidad y cohorte, y el historial académico, con aval de ética.</td>
+            </tr>
+            <tr>
+              <th scope="row">2. Inclusión y NEE</th>
+              <td>Censo 2022; matrícula con discapacidad del CES; registros UTMACH y UNEMI. Odismet se cita como análisis académico del censo, con fecha exacta no verificada.</td>
+              <td>Ninguna fila de este frente está etiquetada como prensa. La comparación censo–matrícula sigue siendo indicativa.</td>
+              <td>Estudiantes con discapacidad o NEE por carrera, adaptaciones aplicadas y aliados de El Oro y Guayas.</td>
+            </tr>
+            <tr>
+              <th scope="row">3. Personalización</th>
+              <td>BID (competencias docentes); modalidad, personal académico y razones brutas de UNEMI. G-nerando se cita como muestra no censal de 245 docentes.</td>
+              <td>Expreso (40 %); El Universo sobre Ser Estudiante 2022-2023, mientras el PDF de Ineval no se abra.</td>
+              <td>Reprobación por asignatura, tamaño real de paralelos, horas de retroalimentación y uso del aula virtual.</td>
+            </tr>
+            <tr>
+              <th scope="row">4. Competencias e IA</th>
+              <td>INEC TIC julio 2025; BID; UNESCO IESALC (ALC, presentado el 9 de septiembre de 2026) y la encuesta UNESCO del 8 de junio de 2023, cada una en su ámbito.</td>
+              <td>La Hora (orientaciones del Ministerio de Educación) y Lupa Media (abandono escolar). El PDF del Ministerio no se abrió.</td>
+              <td>Diagnóstico docente en ambas universidades y en instituciones fiscales aliadas; políticas de IA vigentes.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Hipótesis de trabajo frente a la rúbrica</h3>
+      <div class="callout hypothesis">
+        <p class="label">No es un puntaje</p>
+        <p>Cada celda es una lectura cualitativa de la evidencia reunida, para que el grupo la discuta y la cambie. No es la nota de un par evaluador. Los pares externos —al menos dos, ajenos a ambas universidades— aplican la rúbrica después de presentada la propuesta. El listado de elegibles exige un promedio mayor o igual a 80,00 sobre 100. Si dos evaluaciones difieren en 30 puntos o más y al menos una es aprobatoria, interviene un tercer par y la nota final es el promedio de las tres.</p>
+        <p><span class="tag tag-hip">Respaldo alto</span> el criterio se apoya en cifras oficiales o institucionales ya reunidas. <span class="tag tag-hip">Respaldo parcial</span> hay piezas, y falta un eslabón (dato interno, definición o componente por diseñar). <span class="tag tag-hip">Por construir</span> el criterio depende de información que este diagnóstico marca como pendiente, o de evidencia indirecta.</p>
+      </div>
+      <div class="table-scroll">
+        <table class="hypo">
+          <caption>Rúbrica de pares académicos externos (bases, numeral 11.2) leída como hipótesis. Total de la rúbrica: 100 puntos. Mínimo: 80,00.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Criterio</th>
+              <th scope="col">Frente 1</th>
+              <th scope="col">Frente 2</th>
+              <th scope="col">Frente 3</th>
+              <th scope="col">Frente 4</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Coherencia de la propuesta<br>20 pts. Problema, objetivos, metodología, cronograma y resultados.</th>
+              <td><span class="tag tag-hip">Respaldo alto</span> El problema queda acotado con la serie CES, la permanencia UTMACH y la fricción de nivelación en UNEMI.</td>
+              <td><span class="tag tag-hip">Respaldo alto</span> Censo, matrícula CES y registros de ambas universidades describen la brecha, con la advertencia de definición.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> El diagnóstico dice que no hay estadística oficial directa de carga de evaluación formativa. Se usan proxies.</td>
+              <td><span class="tag tag-hip">Respaldo alto</span> INEC, BID y UNESCO describen un problema que ya no cabe formular solo como falta de acceso.</td>
+            </tr>
+            <tr>
+              <th scope="row">Calidad científica, pertinencia y componente tecnológico<br>20 pts. Diseño riguroso y adecuación de la IA o las tecnologías digitales al área.</th>
+              <td><span class="tag tag-hip">Respaldo parcial</span> Una IA de detección temprana solo es pertinente si usa datos que hoy son internos y si hay aval de ética. Este documento no trae un diseño.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> La inclusión educativa está en la definición del Área 1. El componente concreto depende de adaptaciones y recursos aún por confirmar.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> La personalización es el uso más directo de IA en este expediente, y a la vez el problema con la base más indirecta.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> La gobernanza y el uso ético están documentados en UNESCO. No hay estadística oficial nacional de competencias de IA en Ecuador.</td>
+            </tr>
+            <tr>
+              <th scope="row">Alcance de la propuesta / recursos<br>10 pts. Metas, dinero, tiempo y factibilidad.</th>
+              <td><span class="tag tag-hip">Respaldo parcial</span> El techo es el de la convocatoria. Dimensionar metas exige cohortes internas. Las becas institucionales no son rubro financiable.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> Los grupos son pequeños (104 estudiantes con discapacidad en UTMACH; tipos con n bajos en 2019). Una meta nacional desborda el plazo y el monto.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> La razón estudiantes/docente de nivelación es bruta y no dimensiona paralelos.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> Una línea base docente, una guía y un esquema de gobernanza caben como productos. Medir competencias exige instrumento interno.</td>
+            </tr>
+            <tr>
+              <th scope="row">Integración del equipo de trabajo<br>20 pts. Articulación de docentes y estudiantes de ambas instituciones.</th>
+              <td><span class="tag tag-hip">Por construir</span> Hay complementariedad de datos (SIUTMACH y nivelación UNEMI). El equipo de la convocatoria no está nombrado en este documento.</td>
+              <td><span class="tag tag-hip">Por construir</span> Ambas universidades reportan estudiantes con discapacidad. Los aliados de distritos están por confirmar.</td>
+              <td><span class="tag tag-hip">Por construir</span> UNEMI reporta la matrícula en línea y proyectos de IA en ejecución. UTMACH reporta la maestría con mención en IA. Los roles no están asignados.</td>
+              <td><span class="tag tag-hip">Por construir</span> El frente cruza la universidad y el sistema escolar. Las instituciones fiscales aliadas son un dato interno.</td>
+            </tr>
+            <tr>
+              <th scope="row">Transferencia / impacto de productos<br>20 pts. Relevancia, impacto científico y social, contribución a los ODS declarados.</th>
+              <td><span class="tag tag-hip">Respaldo alto</span> El ODS 4 y el efecto sobre permanencia están documentados. La forma de transferir (guía, política, evento) está por elegir dentro de la lista de las bases.</td>
+              <td><span class="tag tag-hip">Respaldo alto</span> El ODS 4 y la inclusión están en el centro del frente. La transferencia depende de aliados y de adaptaciones aún no confirmadas.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> El impacto en el aprendizaje es el objetivo del área, y no está medido aquí con un indicador oficial directo de evaluación formativa.</td>
+              <td><span class="tag tag-hip">Respaldo alto</span> El hallazgo empuja a formación docente y a orientaciones de uso ético, que encajan con los productos de vinculación de las bases.</td>
+            </tr>
+            <tr>
+              <th scope="row">Atención a grupos prioritarios<br>10 pts. Aporte del proyecto a esos grupos.</th>
+              <td><span class="tag tag-hip">Respaldo alto</span> Senescyt 2019 desagrega sexo, autoidentificación, discapacidad y financiamiento. Son cifras provisionales en discapacidad y de otra serie que la del CES.</td>
+              <td><span class="tag tag-hip">Respaldo alto</span> El frente está definido sobre discapacidad y NEE. La comparación con el censo no es una tasa de cobertura.</td>
+              <td><span class="tag tag-hip">Respaldo parcial</span> Las fuentes reunidas no desagregan personalización ni una reprobación oficial por grupo prioritario.</td>
+              <td><span class="tag tag-hip">Respaldo alto</span> ENEMDU julio 2025 desagrega rural, quintil 1 e indígena. No sustituye un enfoque de discapacidad.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Mapeo preliminar de productos mínimos</h3>
+      <p class="prose">Los productos de abajo son los del numeral 10 de las bases y aplican sea cual sea el frente. La columna de encaje es un ejemplo para discutir, no un compromiso del proyecto. Cada integrante del equipo debe evidenciar participación en al menos un producto. Los artículos tienen que estar en el cronograma desde la postulación: la prórroga de hasta 12 meses no se concede si lo único pendiente es redactarlos.</p>
+      <div class="table-scroll">
+        <table>
+          <caption>Productos mínimos (bases, numeral 10) y encaje posible, no decidido.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Producto mínimo</th>
+              <th scope="col">Encaje a discutir</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">a) Dos artículos en revista al menos cuartil 3 (SJR/JCR), o carta de aceptación, con filiación UTMACH y UNEMI y referencia al convenio</th>
+              <td>El objeto empírico sale del frente elegido y de los datos internos que se logren liberar. Si al cierre no hay publicación ni aceptación, las bases admiten de forma temporal la constancia de envío y pasan el proyecto a «Cierre condicionado» por un máximo de 12 meses.</td>
+            </tr>
+            <tr>
+              <th scope="row">b) Un evento de socialización (taller o seminario), virtual, presencial o híbrido, con ambas instituciones</th>
+              <td>Cabe en los cuatro frentes. El público (docentes, estudiantes, distritos, bienestar universitario) depende del frente.</td>
+            </tr>
+            <tr>
+              <th scope="row">c) Vinculación con la sociedad: proyecto de vinculación, programa de educación continua, manual o guía, informe a un GAD u otro actor, propuesta de política pública, o convenio derivado</th>
+              <td>Frente 1: guía o recomendaciones de permanencia para bienestar universitario, sin financiar becas con el presupuesto del proyecto. Frente 2: guía de adaptaciones, si los aliados de El Oro y Guayas se confirman. Frente 3: educación continua docente sobre retroalimentación, mirando que UNEMI ya reporta un curso de formación pedagógica inclusiva (23/05/2025) y proyectos de IA en ejecución. Frente 4: orientaciones de uso ético, articuladas al documento del Ministerio de Educación cuando se abra el PDF oficial.</td>
+            </tr>
+            <tr>
+              <th scope="row">d) Un trabajo de titulación de grado y uno de maestría o doctorado, con estudiantes de al menos una de las dos instituciones</th>
+              <td>La oferta ya reportada puede alojar la titulación de maestría si el grupo lo decide: UTMACH, Maestría en Educación con mención en Inteligencia Artificial (presencial, en línea e híbrida); UNEMI, Maestría en Inteligencia Artificial para la Educación (en línea). Ambas constan en las rendiciones de cuentas 2025.</td>
+            </tr>
+            <tr>
+              <th scope="row">e) Evidencia de un producto susceptible de registro de propiedad intelectual, o patente de invención en proceso</th>
+              <td>En educación el encaje habitual es un desarrollo tecnológico (plataforma, modelo o recurso) susceptible de registro. Este diagnóstico no preselecciona ningún registro. Las bases permiten financiar gastos de propiedad intelectual y exigen acuerdo escrito sobre custodia de equipos, software y bibliografía.</td>
+            </tr>
+            <tr>
+              <th scope="row">f) Un producto adicional: otro artículo, una ponencia, un libro o capítulo, o la dirección de un trabajo de titulación de grado</th>
+              <td>Se elige al armar el cronograma. No está preasignado a un frente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>Marco que pesa igual en los cuatro frentes</h3>
+      <div class="prose">
+        <p>La convocatoria busca financiar un proyecto por cada área priorizada. Si la calidad técnica o el número de propuestas no lo permite, la DIDI UTMACH y el Decanato de Investigación UNEMI pueden financiar más de un proyecto en las áreas con mayor calificación, hasta agotar los recursos. El monto de hasta USD 100.000,00 es referencial y está sujeto a la disponibilidad que definan esas dos dependencias. La universidad ejecutora de cada proyecto aprobado la deciden ellas.</p>
+        <p>Duración de 24 a 36 meses, contados desde el contrato o el acta de inicio. Una sola prórroga, de hasta 12 meses, por fuerza mayor o caso fortuito reportado en los informes de avance. Informes de avance cada 6 meses. Horas en el distributivo, si el financiamiento se aprueba, según la normativa de cada universidad.</p>
+        <p>Rubros financiables: infraestructura tecnológica; maquinarias y equipos no disponibles en ninguna de las dos instituciones; bienes fungibles; movilidad y viáticos del personal académico; publicaciones en revistas indexadas en Scopus; propiedad intelectual. No se financian obras civiles, becas, donaciones o retribuciones, alquiler de inmuebles, materiales de oficina ni gastos recurrentes (salarios permanentes y servicios básicos). Esto importa en el frente 1: las 574 y 610 becas UTMACH de 2025 son un mecanismo institucional ya reportado, y no un rubro de esta convocatoria.</p>
+        <p>Cronograma estimado de las bases: verificación de requisitos del 4 al 15 de enero de 2027; notificación el 18 de enero; pares del 19 al 29 de enero; selección del 1 al 5 de febrero; gestión interna del 8 al 25 de febrero; publicación de resultados el 26 de febrero de 2027. Las bases advierten que las fechas específicas se publicarán en el cronograma oficial una vez aprobadas.</p>
+      </div>
+    </section>
+
+    <section class="tab-panel" id="frente-1" data-panel="frente-1" role="tabpanel" aria-labelledby="tab-frente-1">
+      <h2><span class="kicker">Frente 1</span>Deserción, rezago y bajo rendimiento no detectados a tiempo</h2>
+      <p class="lede">Educación superior. La deserción de primer año en las universidades y escuelas politécnicas se mantiene alrededor del 21 % en la serie del CES, con la excepción de 2020. UTMACH y UNEMI ya muestran fricción propia: permanencia interna y Curso de Nivelación. Esa fricción no es la tasa nacional.</p>
+      <nav class="subnav" aria-label="Dentro del frente 1">
+        <a href="#f1-indicadores">Indicadores</a>
+        <a href="#f1-graficos">Gráficos</a>
+        <a href="#f1-analisis">Análisis</a>
+        <a href="#f1-internos">Datos internos</a>
+      </nav>
+
+      <h3 id="f1-indicadores">Indicadores verificados</h3>
+      <div class="filters" data-filter-group="tabla-f1">
+        <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
+        <button type="button" data-filter="institucional" aria-pressed="false">Institucional</button>
+        <button type="button" data-filter="academico" aria-pressed="false">Académico</button>
+        <button type="button" data-filter="prensa" aria-pressed="false">Prensa</button>
+        <button type="button" data-filter="calculo" aria-pressed="false">Cálculo propio</button>
+        <span class="filter-count" aria-live="polite">17 indicadores</span>
+      </div>
+      <div class="table-scroll">
+        <table id="tabla-f1">
+          <caption>Frente 1. Diecisiete indicadores. Las filas de prensa quedan resaltadas.</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Indicador</th>
+              <th scope="col">Valor</th>
+              <th scope="col">Año</th>
+              <th scope="col">Ámbito</th>
+              <th scope="col">Tipo</th>
+              <th scope="col">Fuente</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="F1-01" data-tipo="oficial">
+              <td>F1-01</td>
+              <th scope="row">Deserción de primer año en tercer nivel de grado (UEP)</th>
+              <td class="num">26,07 % (2015); 23,98 % (2016); 21,44 % (2017); 21,33 % (2018); 21,57 % (2019); 16,91 % (2020, año atípico por COVID-19); 20,98 % (2021); 19,55 % (2022); 21,51 % (2023)</td>
+              <td>2015–2023</td>
+              <td>Nacional, universidades y escuelas politécnicas</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://www.ces.gob.ec/wp-content/uploads/2025/12/Plan-de-Desarrollo-2025_.pdf">CES, Plan de Desarrollo del Sistema de Educación Superior 2025, Ilustración 13</a>. Datos MINEDEC–SIIES, cortes 2024 y 2025.</td>
+            </tr>
+            <tr id="F1-02" data-tipo="oficial">
+              <td>F1-02</td>
+              <th scope="row">Deserción de primer año, serie Senescyt (provisional)</th>
+              <td class="num">19,35 % (2015); 19,09 % (2016); 17,77 % (2017); 18,38 % (2018); 18,38 % (2019)</td>
+              <td>2015–2019</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://siau.senescyt.gob.ec/wp-content/uploads/2023/01/Estudio-Indicadores-PND_0123.pdf">Senescyt, Estudio Indicadores PND, tabla 12</a>. SIIES, corte 28/09/2021.</td>
+            </tr>
+            <tr id="F1-03" data-tipo="oficial">
+              <td>F1-03</td>
+              <th scope="row">Deserción de primer año por sexo</th>
+              <td class="num">Hombres 21,28 %; mujeres 16,02 %</td>
+              <td>2019</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>Senescyt, mismo estudio, tabla 13. <a href="https://siau.senescyt.gob.ec/wp-content/uploads/2023/01/Estudio-Indicadores-PND_0123.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F1-04" data-tipo="oficial">
+              <td>F1-04</td>
+              <th scope="row">Deserción de primer año por financiamiento</th>
+              <td class="num">Pública 13,8 %; particular autofinanciada 27,9 %; particular cofinanciada 29,6 %</td>
+              <td>2019</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>Senescyt, mismo estudio, tabla 16. <a href="https://siau.senescyt.gob.ec/wp-content/uploads/2023/01/Estudio-Indicadores-PND_0123.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F1-05" data-tipo="oficial">
+              <td>F1-05</td>
+              <th scope="row">Deserción de primer año por autoidentificación</th>
+              <td class="num">Indígena 20,5 %; afroecuatoriano 18,9 %; mestizo 17,5 %; montubio 14,0 % (total 18,4 %)</td>
+              <td>2019</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>Senescyt, mismo estudio, tabla 14. <a href="https://siau.senescyt.gob.ec/wp-content/uploads/2023/01/Estudio-Indicadores-PND_0123.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F1-06" data-tipo="oficial">
+              <td>F1-06</td>
+              <th scope="row">Deserción de primer año por tipo de discapacidad</th>
+              <td class="num">Intelectual 35,8 %; psicosocial 28,9 %; auditiva 24,7 %; física/motora 18,3 %; visual 10,2 %; sin discapacidad 18,4 %</td>
+              <td>2019</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>Senescyt, mismo estudio, tabla 15. Cifras provisionales; grupos pequeños. <a href="https://siau.senescyt.gob.ec/wp-content/uploads/2023/01/Estudio-Indicadores-PND_0123.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F1-07" data-tipo="prensa">
+              <td>F1-07</td>
+              <th scope="row">Deserción universitaria y estudiantes que abandonan</th>
+              <td class="num">20,46 %; «al menos 150 000 jóvenes abandonan sus estudios superiores cada año»; se concentra en los primeros semestres</td>
+              <td>Nota del 26-abr-2026</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td><a href="https://www.ecuavisa.com/sociedad/desercion-universitaria-ecuador-afecta-150-mil-jovenes-20260426-0039.html">Ecuavisa</a>, que cita a Senescyt. Abrir el estudio original antes de citar.</td>
+            </tr>
+            <tr id="F1-08" data-tipo="prensa">
+              <td>F1-08</td>
+              <th scope="row">Deserción 2015 a 2023 en nota de prensa, y causas en universidades públicas</th>
+              <td class="num">26,30 % (2015) a 20,46 % (2023). Causas citadas en universidades públicas: migración e inicio temprano de la vida laboral</td>
+              <td>Nota del 12-sep-2023</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td><a href="https://www.teleamazonas.com/estudio-senescyt-desercion-universitaria-ecuador/">Teleamazonas</a>, que cita a Senescyt. No coincide con F1-01 (26,07 % en 2015 y 21,51 % en 2023).</td>
+            </tr>
+            <tr id="F1-09" data-tipo="institucional">
+              <td>F1-09</td>
+              <th scope="row">Permanencia UTMACH (iniciaron en t−1 y siguen matriculados en t)</th>
+              <td class="num">2021-22: 3.158 a 2.569; 2022-23: 3.411 a 2.832; 2023-24: 3.826 a 2.748; 2024-25: 4.776 a 4.043</td>
+              <td>2021–2025</td>
+              <td>UTMACH</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td><a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">UTMACH, Rendición de Cuentas 2025 (informe preliminar), Figura 17</a>. Fuente SIUTMACH. Indicador interno: no equivale a la retención SIIES.</td>
+            </tr>
+            <tr id="F1-10" data-tipo="calculo">
+              <td>F1-10</td>
+              <th scope="row">Razón continúan / iniciaron (UTMACH)</th>
+              <td class="num">81,35 %; 83,03 %; 71,82 %; 84,65 %. Brecha absoluta: 589; 579; 1.078; 733 estudiantes</td>
+              <td>2021–2025</td>
+              <td>UTMACH</td>
+              <td><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>Matriculados en t ÷ iniciaron en t−1, sobre F1-09. Fórmulas en la sección de trazabilidad.</td>
+            </tr>
+            <tr id="F1-11" data-tipo="institucional">
+              <td>F1-11</td>
+              <th scope="row">Matrícula UTMACH</th>
+              <td class="num">13.853 (2022); 14.281 (2023); 15.127 (2024); 16.295 (2025)</td>
+              <td>2022–2025</td>
+              <td>UTMACH</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UTMACH, Rendición de Cuentas 2025, Figura 16 (SIUTMACH). <a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F1-12" data-tipo="institucional">
+              <td>F1-12</td>
+              <th scope="row">Becas UTMACH como mecanismo para reducir la deserción</th>
+              <td class="num">574 becas (2025 D1) y 610 (2025 D2)</td>
+              <td>2025</td>
+              <td>UTMACH</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UTMACH, Rendición de Cuentas 2025, texto de la Figura 14. <a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">PDF</a>. Las bases no financian becas.</td>
+            </tr>
+            <tr id="F1-13" data-tipo="institucional">
+              <td>F1-13</td>
+              <th scope="row">Curso de Nivelación UNEMI</th>
+              <td class="num">22.017 matrículas frente a 20.445 estudiantes (por cédula). La diferencia (1.572) corresponde a la segunda matrícula de quienes no aprobaron y a nuevos postulantes del segundo semestre</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td><a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">UNEMI, Informe de Rendición de Cuentas 2025 (preliminar), sección 4.3.1, tabla 12</a>.</td>
+            </tr>
+            <tr id="F1-14" data-tipo="institucional">
+              <td>F1-14</td>
+              <th scope="row">Estudiantes UNEMI</th>
+              <td class="num">56.530 de grado y 28.195 de posgrado (por cédula)</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UNEMI, mismo informe, tabla 12. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>. No es la matrícula por semestre de F3-04.</td>
+            </tr>
+            <tr id="F1-15" data-tipo="prensa">
+              <td>F1-15</td>
+              <th scope="row">Nivelación 2022 en universidades públicas</th>
+              <td class="num">134.097 matriculados en nivelación; 71,14 % aprobó; UNEMI figura entre las de menor aprobación, con índice de reprobación de «40 %» según sus directivos</td>
+              <td>2022</td>
+              <td>Nacional / UNEMI</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td><a href="https://www.expreso.ec/actualidad/siete-aspirantes-logran-cupo-siete-reprueban-nivelacion-198332.html">Expreso, 28 de abril de 2024</a>, que cita un informe Senescyt. El informe original no se localizó.</td>
+            </tr>
+            <tr id="F1-16" data-tipo="oficial">
+              <td>F1-16</td>
+              <th scope="row">Demanda frente a cupos</th>
+              <td class="num">195.804 postulantes, 129.583 cupos; brecha de 66.221</td>
+              <td>Segundo periodo 2022</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>CES, Plan de Desarrollo 2025, Ilustración 14, fuente SNNA-MINEDEC 2022. <a href="https://www.ces.gob.ec/wp-content/uploads/2025/12/Plan-de-Desarrollo-2025_.pdf">PDF</a>. No es una tasa de deserción.</td>
+            </tr>
+            <tr id="F1-17" data-tipo="academico">
+              <td>F1-17</td>
+              <th scope="row">Estudio de caso de deserción en Economía (UTMACH)</th>
+              <td class="num">Encuesta a estudiantes que abandonaron en 2023 D1 y 2023 D2: la deserción más común fue entre 17 y 20 años; 62,07 % mujeres y 37,93 % hombres</td>
+              <td>2023</td>
+              <td>UTMACH, Facultad de Ciencias Empresariales, carrera de Economía</td>
+              <td><span class="tag tag-acad">Académico</span></td>
+              <td>Revista LATAM, vol. 5 n.º 4 (2024), DOI 10.56712/latam.v5i4.2455. <a href="https://revistalatam.redilat.org/index.php/lt/article/view/factores-socioeconomicos-inciden-desercion-universitaria-carrera">Artículo</a>. Es composición de esa encuesta, no la tasa nacional por sexo de F1-03.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="f1-graficos">Gráficos de series homogéneas</h3>
+      <p class="prose">Cada figura usa una sola definición y una sola fuente. Los valores de prensa (F1-07, F1-08, F1-15) no entran en los gráficos.</p>
+      <div class="chart-grid">
+        <figure class="chart span-2">
+          <header>
+            <h4>Serie CES. Deserción de primer año, UEP, 2015–2023</h4>
+            <p>F1-01. Escala 0–30 %. La línea punteada es la frase del CES («estable en torno al 21 %»), no un promedio calculado aquí. El punto de 2020 es el año atípico.</p>
+          </header>
+          <div class="svg-scroll">
+          <svg class="series" viewBox="0 0 640 300" role="img" aria-label="Serie CES de deserción de primer año: 26,07 % en 2015, 23,98 % en 2016, 21,44 % en 2017, 21,33 % en 2018, 21,57 % en 2019, 16,91 % en 2020, 20,98 % en 2021, 19,55 % en 2022 y 21,51 % en 2023.">
+            <line x1="48" y1="24" x2="620" y2="24" stroke="#e3d8c8"/>
+            <line x1="48" y1="92.7" x2="620" y2="92.7" stroke="#e3d8c8"/>
+            <line x1="48" y1="161.3" x2="620" y2="161.3" stroke="#e3d8c8"/>
+            <line x1="48" y1="230" x2="620" y2="230" stroke="#c9bba6"/>
+            <line x1="48" y1="85.8" x2="620" y2="85.8" stroke="#7a5b1e" stroke-dasharray="4 4"/>
+            <text x="8" y="28" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">30</text>
+            <text x="8" y="96" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">20</text>
+            <text x="8" y="165" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">10</text>
+            <text x="16" y="234" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">0</text>
+            <polyline fill="none" stroke="#0f4c5c" stroke-width="2.5" points="48.0,51.0 119.5,65.3 191.0,82.8 262.5,83.5 334.0,81.9 405.5,113.9 477.0,85.9 548.5,95.8 620.0,82.3"/>
+            <g fill="#0f4c5c">
+              <circle cx="48" cy="51" r="4"/>
+              <circle cx="119.5" cy="65.3" r="4"/>
+              <circle cx="191" cy="82.8" r="4"/>
+              <circle cx="262.5" cy="83.5" r="4"/>
+              <circle cx="334" cy="81.9" r="4"/>
+              <circle cx="477" cy="85.9" r="4"/>
+              <circle cx="548.5" cy="95.8" r="4"/>
+              <circle cx="620" cy="82.3" r="4"/>
+            </g>
+            <circle cx="405.5" cy="113.9" r="5" fill="#8c3820"/>
+            <g fill="#1c1915" font-size="11" font-family="Segoe UI, sans-serif" text-anchor="middle">
+              <text x="48" y="252">2015</text><text x="48" y="268">26,07</text>
+              <text x="119.5" y="252">2016</text><text x="119.5" y="268">23,98</text>
+              <text x="191" y="252">2017</text><text x="191" y="268">21,44</text>
+              <text x="262.5" y="252">2018</text><text x="262.5" y="268">21,33</text>
+              <text x="334" y="252">2019</text><text x="334" y="268">21,57</text>
+              <text x="405.5" y="252" fill="#8c3820">2020</text><text x="405.5" y="268" fill="#8c3820">16,91</text>
+              <text x="477" y="252">2021</text><text x="477" y="268">20,98</text>
+              <text x="548.5" y="252">2022</text><text x="548.5" y="268">19,55</text>
+              <text x="620" y="252">2023</text><text x="620" y="268">21,51</text>
+            </g>
+          </svg>
+          </div>
+          <p class="legend"><span><i class="swatch teal"></i>Serie CES, F1-01</span><span><i class="swatch gold"></i>Referencia textual: en torno al 21 %</span><span><i class="swatch clay"></i>2020, año atípico por COVID-19</span></p>
+        </figure>
+      </div>
+      <div class="callout caution">
+        <p class="label">No unir con la serie siguiente</p>
+        <p>El gráfico de abajo usa la misma escala 0–30 % para que el nivel se vea en su magnitud, y es otra publicación. En 2019 el CES reporta 21,57 % y Senescyt 18,38 %. No se resta un punto de una serie contra un punto de la otra. La prensa (20,46 % y 26,30 %) tampoco se superpone a estos gráficos.</p>
+      </div>
+      <div class="chart-grid two">
+        <figure class="chart">
+          <header>
+            <h4>Serie Senescyt, provisional, 2015–2019</h4>
+            <p>F1-02. Corte SIIES 28/09/2021. La publicación no trae 2020–2023. Esos años no son cero: no están en esta serie.</p>
+          </header>
+          <div class="svg-scroll">
+          <svg class="series" viewBox="0 0 640 300" role="img" aria-label="Serie Senescyt provisional de deserción de primer año: 19,35 % en 2015, 19,09 % en 2016, 17,77 % en 2017, 18,38 % en 2018 y 18,38 % en 2019.">
+            <line x1="48" y1="24" x2="620" y2="24" stroke="#e3d8c8"/>
+            <line x1="48" y1="92.7" x2="334" y2="92.7" stroke="#e3d8c8"/>
+            <line x1="48" y1="161.3" x2="334" y2="161.3" stroke="#e3d8c8"/>
+            <line x1="48" y1="230" x2="620" y2="230" stroke="#c9bba6"/>
+            <text x="8" y="28" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">30</text>
+            <text x="8" y="96" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">20</text>
+            <text x="8" y="165" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">10</text>
+            <text x="16" y="234" fill="#5c564c" font-size="12" font-family="Segoe UI, sans-serif">0</text>
+            <polyline fill="none" stroke="#1a6b7a" stroke-width="2.5" points="48.0,97.1 119.5,98.9 191.0,108.0 262.5,103.8 334.0,103.8"/>
+            <g fill="#1a6b7a">
+              <circle cx="48" cy="97.1" r="4"/>
+              <circle cx="119.5" cy="98.9" r="4"/>
+              <circle cx="191" cy="108" r="4"/>
+              <circle cx="262.5" cy="103.8" r="4"/>
+              <circle cx="334" cy="103.8" r="4"/>
+            </g>
+            <text x="470" y="140" fill="#857c70" font-size="13" font-family="Segoe UI, sans-serif" text-anchor="middle">2020–2023 no publicados en esta serie</text>
+            <g fill="#1c1915" font-size="11" font-family="Segoe UI, sans-serif" text-anchor="middle">
+              <text x="48" y="252">2015</text><text x="48" y="268">19,35</text>
+              <text x="119.5" y="252">2016</text><text x="119.5" y="268">19,09</text>
+              <text x="191" y="252">2017</text><text x="191" y="268">17,77</text>
+              <text x="262.5" y="252">2018</text><text x="262.5" y="268">18,38</text>
+              <text x="334" y="252">2019</text><text x="334" y="268">18,38</text>
+            </g>
+          </svg>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UTMACH. Razón de permanencia interna</h4>
+            <p>F1-10. Escala 0–100 %. Matriculados en t ÷ iniciaron en t−1. No es retención SIIES.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">2021-22</span><span class="track"><span class="fill" style="--v: 81.35; --max: 100"></span></span><span class="bar-value">81,35 %</span></div>
+            <div class="bar-row"><span class="bar-label">2022-23</span><span class="track"><span class="fill" style="--v: 83.03; --max: 100"></span></span><span class="bar-value">83,03 %</span></div>
+            <div class="bar-row"><span class="bar-label">2023-24</span><span class="track"><span class="fill warn" style="--v: 71.82; --max: 100"></span></span><span class="bar-value">71,82 %</span></div>
+            <div class="bar-row"><span class="bar-label">2024-25</span><span class="track"><span class="fill" style="--v: 84.65; --max: 100"></span></span><span class="bar-value">84,65 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UTMACH. Brecha absoluta de permanencia</h4>
+            <p>F1-10. Estudiantes: iniciaron en t−1 menos matriculados en t. Escala 0–1.200. No es un conteo oficial de deserción.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">2021-22</span><span class="track"><span class="fill alt" style="--v: 589; --max: 1200"></span></span><span class="bar-value">589</span></div>
+            <div class="bar-row"><span class="bar-label">2022-23</span><span class="track"><span class="fill alt" style="--v: 579; --max: 1200"></span></span><span class="bar-value">579</span></div>
+            <div class="bar-row"><span class="bar-label">2023-24</span><span class="track"><span class="fill warn" style="--v: 1078; --max: 1200"></span></span><span class="bar-value">1.078</span></div>
+            <div class="bar-row"><span class="bar-label">2024-25</span><span class="track"><span class="fill alt" style="--v: 733; --max: 1200"></span></span><span class="bar-value">733</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UTMACH. Matrícula</h4>
+            <p>F1-11. Escala 0–18.000 estudiantes. Serie institucional aparte de la permanencia.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">2022</span><span class="track"><span class="fill" style="--v: 13853; --max: 18000"></span></span><span class="bar-value">13.853</span></div>
+            <div class="bar-row"><span class="bar-label">2023</span><span class="track"><span class="fill" style="--v: 14281; --max: 18000"></span></span><span class="bar-value">14.281</span></div>
+            <div class="bar-row"><span class="bar-label">2024</span><span class="track"><span class="fill" style="--v: 15127; --max: 18000"></span></span><span class="bar-value">15.127</span></div>
+            <div class="bar-row"><span class="bar-label">2025</span><span class="track"><span class="fill" style="--v: 16295; --max: 18000"></span></span><span class="bar-value">16.295</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Senescyt 2019. Sexo</h4>
+            <p>F1-03. Escala 0–30 %. Misma tabla, mismo año. No es el caso de Economía UTMACH (F1-17).</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Hombres</span><span class="track"><span class="fill" style="--v: 21.28; --max: 30"></span></span><span class="bar-value">21,28 %</span></div>
+            <div class="bar-row"><span class="bar-label">Mujeres</span><span class="track"><span class="fill alt" style="--v: 16.02; --max: 30"></span></span><span class="bar-value">16,02 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Senescyt 2019. Financiamiento</h4>
+            <p>F1-04. Escala 0–40 %. «Pública» es la categoría nacional de 2019 (13,8 %), no la deserción de UTMACH ni de UNEMI, y no es el 21,51 % del CES en 2023.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Pública</span><span class="track"><span class="fill" style="--v: 13.8; --max: 40"></span></span><span class="bar-value">13,8 %</span></div>
+            <div class="bar-row"><span class="bar-label">Particular autofinanciada</span><span class="track"><span class="fill" style="--v: 27.9; --max: 40"></span></span><span class="bar-value">27,9 %</span></div>
+            <div class="bar-row"><span class="bar-label">Particular cofinanciada</span><span class="track"><span class="fill" style="--v: 29.6; --max: 40"></span></span><span class="bar-value">29,6 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Senescyt 2019. Autoidentificación</h4>
+            <p>F1-05. Escala 0–25 %. El total de esa tabla es 18,4 %.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Indígena</span><span class="track"><span class="fill" style="--v: 20.5; --max: 25"></span></span><span class="bar-value">20,5 %</span></div>
+            <div class="bar-row"><span class="bar-label">Afroecuatoriano</span><span class="track"><span class="fill" style="--v: 18.9; --max: 25"></span></span><span class="bar-value">18,9 %</span></div>
+            <div class="bar-row"><span class="bar-label">Mestizo</span><span class="track"><span class="fill" style="--v: 17.5; --max: 25"></span></span><span class="bar-value">17,5 %</span></div>
+            <div class="bar-row"><span class="bar-label">Montubio</span><span class="track"><span class="fill" style="--v: 14.0; --max: 25"></span></span><span class="bar-value">14,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">Total de la tabla</span><span class="track"><span class="fill gold" style="--v: 18.4; --max: 25"></span></span><span class="bar-value">18,4 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart span-2">
+          <header>
+            <h4>Senescyt 2019. Tipo de discapacidad</h4>
+            <p>F1-06. Escala 0–40 %. Cifras provisionales y grupos pequeños. Sirve también al frente 2. No es la matrícula del CES de 2023.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Intelectual</span><span class="track"><span class="fill warn" style="--v: 35.8; --max: 40"></span></span><span class="bar-value">35,8 %</span></div>
+            <div class="bar-row"><span class="bar-label">Psicosocial</span><span class="track"><span class="fill warn" style="--v: 28.9; --max: 40"></span></span><span class="bar-value">28,9 %</span></div>
+            <div class="bar-row"><span class="bar-label">Auditiva</span><span class="track"><span class="fill" style="--v: 24.7; --max: 40"></span></span><span class="bar-value">24,7 %</span></div>
+            <div class="bar-row"><span class="bar-label">Física/motora</span><span class="track"><span class="fill" style="--v: 18.3; --max: 40"></span></span><span class="bar-value">18,3 %</span></div>
+            <div class="bar-row"><span class="bar-label">Sin discapacidad</span><span class="track"><span class="fill gold" style="--v: 18.4; --max: 40"></span></span><span class="bar-value">18,4 %</span></div>
+            <div class="bar-row"><span class="bar-label">Visual</span><span class="track"><span class="fill" style="--v: 10.2; --max: 40"></span></span><span class="bar-value">10,2 %</span></div>
+          </div>
+        </figure>
+      </div>
+
+      <h3 id="f1-analisis">Análisis</h3>
+      <div class="prose">
+        <h4>Causas y efectos documentados</h4>
+        <p>Causas que hoy solo están en prensa, y por eso no se citan en firme: elección inadecuada de carrera y falta de orientación vocacional; factores económicos, familiares y de movilidad humana (Ecuavisa, F1-07); migración e inicio temprano de la vida laboral en universidades públicas (Teleamazonas, F1-08); bajo nivel en Matemáticas, Lenguaje, Física y Química, embarazos, migración y necesidad de trabajar en la nivelación UNEMI (Expreso, F1-15).</p>
+        <p>Causa en fuente académica, acotada a un caso: en la carrera de Economía de la UTMACH, responsabilidades domésticas y factores sociales y económicos en mujeres jóvenes (F1-17). El 62,07 % de mujeres en esa encuesta de quienes abandonaron no se lee como la tasa nacional. La tasa nacional de 2019 es otra serie: hombres 21,28 % y mujeres 16,02 % (F1-03).</p>
+        <p>Efecto que el diagnóstico formula, sin una cifra nueva: la brecha entre ingresantes y continuantes reduce el rendimiento de la inversión pública y afecta indicadores de calidad de retención y permanencia. En UTMACH el propio informe reconoce «niveles de deserción o no permanencia». La brecha absoluta más grande de la serie interna es 1.078 estudiantes en 2023-24 (F1-10).</p>
+        <h4>Pertinencia del componente de IA</h4>
+        <p>El Área 1 convoca tecnologías e inteligencia artificial para fortalecer la enseñanza-aprendizaje, la gestión académica, la inclusión y la formación integral. En este frente el problema documentado es la no detección a tiempo. Un componente de IA solo sería pertinente si trabajara sobre el historial académico, la asistencia, las reprobaciones y el uso del aula virtual. Esos datos están en la lista de internos por confirmar, junto con el marco de protección de datos personales y el aval del comité de ética. Esta página no propone un modelo, una variable ni una herramienta.</p>
+        <h4>Grupos prioritarios</h4>
+        <p>En la serie Senescyt 2019, la deserción de primer año es más alta en discapacidad intelectual (35,8 %) y psicosocial (28,9 %), en universidades particulares (27,9 % y 29,6 %) y en autoidentificación indígena (20,5 %). La cifra de universidades públicas es 13,8 %. Las cifras por discapacidad son provisionales y de grupos pequeños. El segundo periodo de 2022 dejó 66.221 postulantes sin cupo (F1-16): es presión de acceso, no deserción.</p>
+        <p>UNEMI concentra otra fricción de ingreso: 22.017 matrículas de nivelación frente a 20.445 estudiantes por cédula en 2025 (F1-13). El «40 %» de reprobación de 2022 sigue en prensa.</p>
+      </div>
+      <h3 id="f1-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <ul class="checklist">
+        <li>Retención oficial SIIES a primer semestre, primer año y segundo año por carrera, modalidad y cohorte (2019–2026), en UTMACH y UNEMI.</li>
+        <li>Historial académico (notas, asistencia, reprobaciones), uso de aula virtual, becas, procedencia (cantón, rural/urbano), nivel socioeconómico y trabajo, por cohorte.</li>
+        <li>Resultados del Curso de Nivelación UNEMI por periodo y modalidad (aprobados y reprobados).</li>
+        <li>Marco de protección de datos personales y aval del comité de ética para el uso de datos estudiantiles.</li>
+      </ul>
+    </section>
+
+    <section class="tab-panel" id="frente-2" data-panel="frente-2" role="tabpanel" aria-labelledby="tab-frente-2">
+      <h2><span class="kicker">Frente 2</span>Brechas de inclusión educativa y accesibilidad pedagógica</h2>
+      <p class="lede">Discapacidad y necesidades educativas especiales. La matrícula universitaria con discapacidad pesa 0,64 % en el sistema en 2023, y lo mismo en UTMACH en 2025. En los grupos de 15 a 29 años el Censo registra alrededor del 3 % con dificultad funcional. Las dos mediciones no se restan.</p>
+      <nav class="subnav" aria-label="Dentro del frente 2">
+        <a href="#f2-indicadores">Indicadores</a>
+        <a href="#f2-graficos">Gráficos</a>
+        <a href="#f2-analisis">Análisis</a>
+        <a href="#f2-internos">Datos internos</a>
+      </nav>
+      <h3 id="f2-indicadores">Indicadores verificados</h3>
+      <div class="filters" data-filter-group="tabla-f2">
+        <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
+        <button type="button" data-filter="institucional" aria-pressed="false">Institucional</button>
+        <button type="button" data-filter="academico" aria-pressed="false">Académico</button>
+        <button type="button" data-filter="prensa" aria-pressed="false">Prensa</button>
+        <button type="button" data-filter="calculo" aria-pressed="false">Cálculo propio</button>
+        <span class="filter-count" aria-live="polite">14 indicadores</span>
+      </div>
+      <div class="table-scroll">
+        <table id="tabla-f2">
+          <caption>Frente 2. Catorce indicadores. No hay filas de prensa en este frente.</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Indicador</th>
+              <th scope="col">Valor</th>
+              <th scope="col">Año</th>
+              <th scope="col">Ámbito</th>
+              <th scope="col">Tipo</th>
+              <th scope="col">Fuente</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="F2-01" data-tipo="oficial">
+              <td>F2-01</td>
+              <th scope="row">Población de 5 años o más con dificultad funcional permanente («mucha o total») en al menos una esfera</th>
+              <td class="num">1.099.435 personas = 7,0 %; 53,6 % mujeres y 46,4 % hombres; 38,2 % de ellas con más de una dificultad</td>
+              <td>2022</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://www.censoecuador.gob.ec/wp-content/uploads/2024/12/Dificultades_Funcionales_CPV_Dic2024.pdf">INEC, Censo 2022, Resultados temáticos: Dificultades funcionales (diciembre 2024)</a>.</td>
+            </tr>
+            <tr id="F2-02" data-tipo="oficial">
+              <td>F2-02</td>
+              <th scope="row">El mismo indicador por provincia</th>
+              <td class="num">El Oro 7,4 %; Guayas 6,6 %; Cañar 10,6 % (máximo); Galápagos 4,2 % (mínimo)</td>
+              <td>2022</td>
+              <td>Provincias</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>INEC, mismo documento. <a href="https://www.censoecuador.gob.ec/wp-content/uploads/2024/12/Dificultades_Funcionales_CPV_Dic2024.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F2-03" data-tipo="oficial">
+              <td>F2-03</td>
+              <th scope="row">El mismo indicador por edad</th>
+              <td class="num">15-19 años 3,0 %; 20-24 años 2,9 %; 25-29 años 3,0 %; 30-34 años 3,0 %</td>
+              <td>2022</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>INEC, mismo documento, gráfico por grupos quinquenales. <a href="https://www.censoecuador.gob.ec/wp-content/uploads/2024/12/Dificultades_Funcionales_CPV_Dic2024.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F2-04" data-tipo="oficial">
+              <td>F2-04</td>
+              <th scope="row">Estudiantes con discapacidad atendidos por el Ministerio de Educación</th>
+              <td class="num">50.676</td>
+              <td>Nota del 15-jul-2025</td>
+              <td>Nacional, sistema educativo escolar</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://educacion.gob.ec/mas-de-50-mil-estudiantes-con-discapacidad-reciben-atencion-educativa-inclusiva/">Ministerio de Educación, Deporte y Cultura</a>. No es matrícula universitaria.</td>
+            </tr>
+            <tr id="F2-05" data-tipo="academico">
+              <td>F2-05</td>
+              <th scope="row">Asistencia a clases de personas con discapacidad de 5 a 29 años, y culminación del bachillerato</th>
+              <td class="num">54,66 % asistía a clases frente a 63 % de la población general del mismo rango. Solo 14 de cada 100 personas con discapacidad culminaron el bachillerato frente a casi 28 de cada 100 sin discapacidad (15 años y más)</td>
+              <td>Censo 2022</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-acad">Académico</span></td>
+              <td><a href="https://www.odismet.org/blog/la-mayoria-de-los-estudiantes-con-discapacidad-se-forma-en-escuelas-publicas-de-ecuador">Odismet (Escobar y Guerra), publicación 2025</a>. Análisis del Censo 2022. Fecha exacta no verificada.</td>
+            </tr>
+            <tr id="F2-06" data-tipo="oficial">
+              <td>F2-06</td>
+              <th scope="row">Matrícula con discapacidad en universidades y escuelas politécnicas</th>
+              <td class="num">5.364 estudiantes (2023): física/motora 49,37 % (2.648), visual 19,33 % (1.037), auditiva 13,35 % (716), lenguaje 1,29 % (69). La matrícula intelectual crece 23,13 % anual en promedio. Variación anual promedio total 3,50 % (2015–2023)</td>
+              <td>2023</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>CES, Plan de Desarrollo 2025, Ilustración 9. <a href="https://www.ces.gob.ec/wp-content/uploads/2025/12/Plan-de-Desarrollo-2025_.pdf">PDF</a>. El desglose reproducido no completa el 100 %.</td>
+            </tr>
+            <tr id="F2-07" data-tipo="oficial">
+              <td>F2-07</td>
+              <th scope="row">Matrícula total en UEP</th>
+              <td class="num">841.403</td>
+              <td>2023</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>CES, Plan de Desarrollo 2025, Ilustración 8. <a href="https://www.ces.gob.ec/wp-content/uploads/2025/12/Plan-de-Desarrollo-2025_.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F2-08" data-tipo="calculo">
+              <td>F2-08</td>
+              <th scope="row">Peso de la matrícula con discapacidad en UEP</th>
+              <td class="num">0,64 %</td>
+              <td>2023</td>
+              <td>Nacional UEP</td>
+              <td><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>5.364 ÷ 841.403 (F2-06 ÷ F2-07).</td>
+            </tr>
+            <tr id="F2-09" data-tipo="institucional calculo">
+              <td>F2-09</td>
+              <th scope="row">Estudiantes con discapacidad UTMACH</th>
+              <td class="num">104 de 16.295 (Matriz 67; Machala 33; Arenillas 4; Piñas 0) = 0,64 %</td>
+              <td>2025</td>
+              <td>UTMACH</td>
+              <td><span class="tag tag-inst">Institucional</span><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>UTMACH, Rendición de Cuentas 2025, tabla 12 (SIUTMACH). El 0,64 % es 104 ÷ 16.295. <a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F2-10" data-tipo="institucional">
+              <td>F2-10</td>
+              <th scope="row">Beneficiarios de «adaptaciones para personas con necesidades especiales»</th>
+              <td class="num">202</td>
+              <td>2025</td>
+              <td>UTMACH</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UTMACH, Rendición de Cuentas 2025, Tabla 49, matriz de políticas públicas para la igualdad. Dirección de Bienestar Universitario. <a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">PDF</a>. El informe no explica la diferencia con los 104 de F2-09.</td>
+            </tr>
+            <tr id="F2-11" data-tipo="institucional calculo">
+              <td>F2-11</td>
+              <th scope="row">Estudiantes con discapacidad UNEMI (grado)</th>
+              <td class="num">692 (1S-2025) y 724 (2S-2025), sobre 49.913 y 48.917 matrículas = 1,39 % y 1,48 %</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>UNEMI, Rendición de Cuentas 2025, tablas 18 y 16. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>. El denominador es matrícula de grado.</td>
+            </tr>
+            <tr id="F2-12" data-tipo="institucional">
+              <td>F2-12</td>
+              <th scope="row">Estudiantes con discapacidad UNEMI (nivelación)</th>
+              <td class="num">154 (1S-2025) y 149 (2S-2025)</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UNEMI, mismo informe, tabla 15. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F2-13" data-tipo="institucional">
+              <td>F2-13</td>
+              <th scope="row">Becas por discapacidad UNEMI</th>
+              <td class="num">224 (abril-julio 2025) y 221 (agosto-diciembre 2025)</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UNEMI, mismo informe, tabla 22. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>. No se equipara el periodo de becas con el semestre de matrícula: el informe usa rótulos distintos. Las bases no financian becas.</td>
+            </tr>
+            <tr id="F2-14" data-tipo="institucional">
+              <td>F2-14</td>
+              <th scope="row">Capacitación UNEMI en educación inclusiva</th>
+              <td class="num">Curso «Formación pedagógica inclusiva universitaria orientada a la mejora de la calidad educativa para estudiantes con Necesidades Educativas Especiales (NEE)» (23/05/2025)</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UNEMI, mismo informe, listado de capacitaciones. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="f2-graficos">Gráficos de series homogéneas</h3>
+      <div class="stat-grid">
+        <article class="stat"><b>0,64 %</b><span>UEP, 2023. 5.364 ÷ 841.403. Cálculo sobre CES. Denominador: matrícula total.</span></article>
+        <article class="stat"><b>0,64 %</b><span>UTMACH, 2025. 104 ÷ 16.295. Mismo porcentaje, otro año y otro denominador.</span></article>
+        <article class="stat"><b>1,39 % y 1,48 %</b><span>UNEMI grado, 1S y 2S 2025. 692 ÷ 49.913 y 724 ÷ 48.917. Denominador: matrícula de grado, no toda la universidad.</span></article>
+      </div>
+      <div class="callout caution">
+        <p class="label">Estas tres fichas no son una serie</p>
+        <p>Coinciden en el tema y difieren en año, denominador e institución. Por eso no van en un mismo gráfico. Tampoco se comparan como tasa de cobertura contra el 7,0 % del Censo (5 años y más) ni contra el alrededor del 3 % de los grupos de 15 a 29 años: la definición de dificultad funcional no es la del registro de matrícula con discapacidad.</p>
+      </div>
+      <div class="chart-grid two">
+        <figure class="chart">
+          <header>
+            <h4>Dificultad funcional «mucha o total», Censo 2022</h4>
+            <p>F2-01 y F2-02. Escala 0–12 %. Mismo indicador. Cañar y Galápagos son el máximo y el mínimo provincial citados.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Nacional (5 años y más)</span><span class="track"><span class="fill gold" style="--v: 7.0; --max: 12"></span></span><span class="bar-value">7,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">El Oro</span><span class="track"><span class="fill" style="--v: 7.4; --max: 12"></span></span><span class="bar-value">7,4 %</span></div>
+            <div class="bar-row"><span class="bar-label">Guayas</span><span class="track"><span class="fill" style="--v: 6.6; --max: 12"></span></span><span class="bar-value">6,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Cañar (máximo)</span><span class="track"><span class="fill" style="--v: 10.6; --max: 12"></span></span><span class="bar-value">10,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Galápagos (mínimo)</span><span class="track"><span class="fill" style="--v: 4.2; --max: 12"></span></span><span class="bar-value">4,2 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>El mismo indicador por edad, más el total de 5 años y más</h4>
+            <p>F2-03 y F2-01. Escala 0–12 %. La lectura del diagnóstico sitúa los grupos de 15 a 29 años alrededor del 3 %. La tabla también publica 30-34 años en 3,0 %.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">5 años y más</span><span class="track"><span class="fill gold" style="--v: 7.0; --max: 12"></span></span><span class="bar-value">7,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">15-19</span><span class="track"><span class="fill" style="--v: 3.0; --max: 12"></span></span><span class="bar-value">3,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">20-24</span><span class="track"><span class="fill" style="--v: 2.9; --max: 12"></span></span><span class="bar-value">2,9 %</span></div>
+            <div class="bar-row"><span class="bar-label">25-29</span><span class="track"><span class="fill" style="--v: 3.0; --max: 12"></span></span><span class="bar-value">3,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">30-34</span><span class="track"><span class="fill" style="--v: 3.0; --max: 12"></span></span><span class="bar-value">3,0 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Composición citada de la matrícula con discapacidad, UEP 2023</h4>
+            <p>F2-06. Escala 0–60 % del total de 5.364. Solo los tipos con porcentaje en la fuente. No se completa el resto.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Física/motora</span><span class="track"><span class="fill" style="--v: 49.37; --max: 60"></span></span><span class="bar-value">49,37 % · 2.648</span></div>
+            <div class="bar-row"><span class="bar-label">Visual</span><span class="track"><span class="fill" style="--v: 19.33; --max: 60"></span></span><span class="bar-value">19,33 % · 1.037</span></div>
+            <div class="bar-row"><span class="bar-label">Auditiva</span><span class="track"><span class="fill" style="--v: 13.35; --max: 60"></span></span><span class="bar-value">13,35 % · 716</span></div>
+            <div class="bar-row"><span class="bar-label">Lenguaje</span><span class="track"><span class="fill" style="--v: 1.29; --max: 60"></span></span><span class="bar-value">1,29 % · 69</span></div>
+          </div>
+          <p class="scale">Además, la fuente indica que la matrícula intelectual crece 23,13 % anual en promedio y que el total varía 3,50 % anual en promedio entre 2015 y 2023. Esas tasas no son parte de este gráfico de composición.</p>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UTMACH 2025. Estudiantes con discapacidad por sede</h4>
+            <p>F2-09. Escala 0–80 personas. Suma publicada: 104.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Matriz</span><span class="track"><span class="fill" style="--v: 67; --max: 80"></span></span><span class="bar-value">67</span></div>
+            <div class="bar-row"><span class="bar-label">Machala</span><span class="track"><span class="fill" style="--v: 33; --max: 80"></span></span><span class="bar-value">33</span></div>
+            <div class="bar-row"><span class="bar-label">Arenillas</span><span class="track"><span class="fill" style="--v: 4; --max: 80"></span></span><span class="bar-value">4</span></div>
+            <div class="bar-row"><span class="bar-label">Piñas</span><span class="track"><span class="fill zero" style="--v: 0; --max: 80"></span></span><span class="bar-value">0</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UNEMI 2025. Estudiantes con discapacidad</h4>
+            <p>F2-11 y F2-12. Escala 0–800 personas. Grado y nivelación, dos semestres.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Grado 1S</span><span class="track"><span class="fill" style="--v: 692; --max: 800"></span></span><span class="bar-value">692</span></div>
+            <div class="bar-row"><span class="bar-label">Grado 2S</span><span class="track"><span class="fill" style="--v: 724; --max: 800"></span></span><span class="bar-value">724</span></div>
+            <div class="bar-row"><span class="bar-label">Nivelación 1S</span><span class="track"><span class="fill alt" style="--v: 154; --max: 800"></span></span><span class="bar-value">154</span></div>
+            <div class="bar-row"><span class="bar-label">Nivelación 2S</span><span class="track"><span class="fill alt" style="--v: 149; --max: 800"></span></span><span class="bar-value">149</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UNEMI 2025. Becas por discapacidad</h4>
+            <p>F2-13. Escala 0–300 becas. Unidad distinta de la matrícula: no se suma con el gráfico anterior.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Abril–julio</span><span class="track"><span class="fill gold" style="--v: 224; --max: 300"></span></span><span class="bar-value">224</span></div>
+            <div class="bar-row"><span class="bar-label">Agosto–diciembre</span><span class="track"><span class="fill gold" style="--v: 221; --max: 300"></span></span><span class="bar-value">221</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Censo 2022. Sexo, entre quienes tienen dificultad funcional</h4>
+            <p>F2-01. Escala 0–100 %. 53,6 % mujeres y 46,4 % hombres. Aparte: 38,2 % tiene más de una dificultad.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Mujeres</span><span class="track"><span class="fill" style="--v: 53.6; --max: 100"></span></span><span class="bar-value">53,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Hombres</span><span class="track"><span class="fill alt" style="--v: 46.4; --max: 100"></span></span><span class="bar-value">46,4 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Asistencia a clases, 5 a 29 años (análisis del censo)</h4>
+            <p>F2-05. Escala 0–100 %. Odismet sobre el Censo 2022. Fecha exacta del artículo no verificada. «Casi 28 de cada 100» no se grafica: no es un punto cerrado.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Con discapacidad</span><span class="track"><span class="fill" style="--v: 54.66; --max: 100"></span></span><span class="bar-value">54,66 %</span></div>
+            <div class="bar-row"><span class="bar-label">Población general</span><span class="track"><span class="fill gold" style="--v: 63; --max: 100"></span></span><span class="bar-value">63 %</span></div>
+          </div>
+          <p class="scale">En texto, la misma fuente: 14 de cada 100 personas con discapacidad culminaron el bachillerato, frente a casi 28 de cada 100 sin discapacidad (15 años y más).</p>
+        </figure>
+      </div>
+
+      <h3 id="f2-analisis">Análisis</h3>
+      <div class="prose">
+        <h4>Causas y efectos documentados</h4>
+        <p>El expediente no cierra una cadena causal de la subrepresentación. Documenta la magnitud en el censo, la composición de la matrícula universitaria y una deserción diferencial. En 2019, dentro de la serie Senescyt, la deserción de primer año fue 35,8 % en discapacidad intelectual y 28,9 % en psicosocial, frente a 18,4 % sin discapacidad (F1-06, cifras provisionales, grupos pequeños). El efecto observable es de acceso y permanencia desigual, no una tasa de cobertura.</p>
+        <p>En el sistema escolar, el Ministerio de Educación reporta 50.676 estudiantes con discapacidad atendidos (nota del 15 de julio de 2025). Esa cifra no se suma a las 5.364 de la matrícula universitaria de 2023.</p>
+        <p>UTMACH reporta 104 estudiantes con discapacidad y, en otra tabla, 202 beneficiarios de adaptaciones para personas con necesidades especiales. Las dos cifras conviven en la rendición de cuentas 2025 y el diagnóstico no explica la diferencia. UNEMI ya impartió, el 23 de mayo de 2025, un curso de formación pedagógica inclusiva orientado a NEE.</p>
+        <h4>Pertinencia del componente de IA</h4>
+        <p>La definición del Área 1 nombra la inclusión educativa como uno de los procesos a fortalecer con tecnologías e IA. Un componente sería pertinente si respondiera a adaptaciones curriculares y a accesibilidad pedagógica. La disponibilidad de lectores de pantalla, subtitulado y lengua de señas, los tiempos de respuesta y la satisfacción están en la lista de datos internos: todavía no son un hallazgo. Esta página no elige una herramienta.</p>
+        <h4>Grupos prioritarios</h4>
+        <p>El frente está definido sobre discapacidad y NEE. Dentro de la población con dificultad funcional, el 53,6 % son mujeres. El diagnóstico publica El Oro (7,4 %) y Guayas (6,6 %) junto al máximo provincial, Cañar (10,6 %), y al mínimo, Galápagos (4,2 %). Esos porcentajes son de dificultad funcional en la población de 5 años y más, no de matrícula universitaria.</p>
+      </div>
+      <h3 id="f2-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <ul class="checklist">
+        <li>Estudiantes con discapacidad o NEE por carrera, tipo, grado y modalidad; retención y titulación de esos estudiantes.</li>
+        <li>Adaptaciones curriculares aplicadas, tiempos de respuesta, recursos de accesibilidad disponibles (lectores de pantalla, subtitulado, lengua de señas) y satisfacción.</li>
+        <li>Instituciones educativas aliadas de El Oro y Guayas con estudiantes NEE (distritos) y su disponibilidad para convenios.</li>
+      </ul>
+    </section>
+
+    <section class="tab-panel" id="frente-3" data-panel="frente-3" role="tabpanel" aria-labelledby="tab-frente-3">
+      <h2><span class="kicker">Frente 3</span>Baja personalización del aprendizaje y sobrecarga en la evaluación formativa</h2>
+      <p class="lede">No existe una estadística oficial directa sobre la carga de evaluación formativa. Este frente usa proxies: competencias docentes de personalización y evaluación, relación estudiantes/docente, modalidad en línea y reprobación reportada por prensa. Es el frente con la base estadística más indirecta.</p>
+      <nav class="subnav" aria-label="Dentro del frente 3">
+        <a href="#f3-indicadores">Indicadores</a>
+        <a href="#f3-graficos">Gráficos</a>
+        <a href="#f3-analisis">Análisis</a>
+        <a href="#f3-internos">Datos internos</a>
+      </nav>
+      <h3 id="f3-indicadores">Indicadores verificados</h3>
+      <div class="filters" data-filter-group="tabla-f3">
+        <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
+        <button type="button" data-filter="institucional" aria-pressed="false">Institucional</button>
+        <button type="button" data-filter="academico" aria-pressed="false">Académico</button>
+        <button type="button" data-filter="prensa" aria-pressed="false">Prensa</button>
+        <button type="button" data-filter="calculo" aria-pressed="false">Cálculo propio</button>
+        <span class="filter-count" aria-live="polite">11 indicadores</span>
+      </div>
+      <div class="table-scroll">
+        <table id="tabla-f3">
+          <caption>Frente 3. Once indicadores. Los de prensa no entran en los gráficos.</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Indicador</th>
+              <th scope="col">Valor</th>
+              <th scope="col">Año</th>
+              <th scope="col">Ámbito</th>
+              <th scope="col">Tipo</th>
+              <th scope="col">Fuente</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="F3-01" data-tipo="oficial">
+              <td>F3-01</td>
+              <th scope="row">Docentes de Ecuador con nivel básico de competencia digital (autoevaluación)</th>
+              <td class="num">Evaluación 51 %; personalización 49 %; práctica pedagógica 47 %; selección y creación 45 %. Promedio de 6 países: evaluación 42 %; personalización 41 %</td>
+              <td>2021–2024 (nota técnica, agosto 2025)</td>
+              <td>Ecuador, 9.118 docentes participantes</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://teachertaskforce.org/sites/default/files/2025-11/An-Approach-to-Teachers-Digital-Competency-in-Latin-America_compressed.pdf">BID, Nota técnica IDB-TN-3160, tabla 6</a>. El promedio de 6 países no está publicado en la fuente para práctica pedagógica ni para selección y creación.</td>
+            </tr>
+            <tr id="F3-02" data-tipo="oficial calculo">
+              <td>F3-02</td>
+              <th scope="row">Área pedagogía (agregado)</th>
+              <td class="num">35 % de los docentes de Ecuador alcanza el nivel básico; por tanto, 65 % no lo alcanza. Promedio de 6 países: 27 %</td>
+              <td>2021–2024</td>
+              <td>Ecuador</td>
+              <td><span class="tag tag-oficial">Oficial</span><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>BID, mismo documento, figura 3. El 65 % es 100 % − 35 %. <a href="https://teachertaskforce.org/sites/default/files/2025-11/An-Approach-to-Teachers-Digital-Competency-in-Latin-America_compressed.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F3-03" data-tipo="calculo">
+              <td>F3-03</td>
+              <th scope="row">Estudiantes por docente en el Curso de Nivelación UNEMI</th>
+              <td class="num">171,8 (1S-2025) y 169,7 (2S-2025)</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>10.305 ÷ 60 docentes (1S) y 11.712 ÷ 69 (2S). Tablas 13 y 5 de la rendición UNEMI 2025. Razón bruta: no es el tamaño real de paralelo. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F3-04" data-tipo="institucional calculo">
+              <td>F3-04</td>
+              <th scope="row">Matrícula de grado UNEMI en modalidad en línea</th>
+              <td class="num">31.007 de 49.913 (62,1 %) en 1S-2025 y 29.656 de 48.917 (60,6 %) en 2S-2025</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>UNEMI, Rendición de Cuentas 2025, tabla 16. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>. Matrícula de semestre, no los 56.530 estudiantes por cédula de F1-14.</td>
+            </tr>
+            <tr id="F3-05" data-tipo="institucional calculo">
+              <td>F3-05</td>
+              <th scope="row">Nivelación UNEMI en línea</th>
+              <td class="num">4.425 de 10.305 (42,9 %) en 1S y 5.487 de 11.712 (46,9 %) en 2S</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span><span class="tag tag-calc">Cálculo propio</span></td>
+              <td>UNEMI, Rendición de Cuentas 2025, tabla 13. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F3-06" data-tipo="institucional">
+              <td>F3-06</td>
+              <th scope="row">Personal académico UNEMI</th>
+              <td class="num">Total 2.091 (nivelación 129; grado 1.019; posgrado 943); 100 % con cuarto nivel</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UNEMI, Rendición de Cuentas 2025, tabla 4. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>. El personal de nivelación de esta tabla (129) y los docentes de la razón bruta (60 y 69, tablas 13 y 5) son cifras distintas del mismo informe.</td>
+            </tr>
+            <tr id="F3-07" data-tipo="prensa">
+              <td>F3-07</td>
+              <th scope="row">Reprobación en nivelación (UNEMI)</th>
+              <td class="num">Índice de reprobación de 40 %. Causas citadas: bajo nivel en Matemáticas, Lenguaje, Física y Química, y factores sociales y económicos</td>
+              <td>2022</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td>Expreso, misma nota que F1-15. <a href="https://www.expreso.ec/actualidad/siete-aspirantes-logran-cupo-siete-reprueban-nivelacion-198332.html">Nota</a>.</td>
+            </tr>
+            <tr id="F3-08" data-tipo="prensa">
+              <td>F3-08</td>
+              <th scope="row">Evaluación Ser Estudiante 2022-2023</th>
+              <td class="num">Al terminar la EGB, 5 de cada 10 no alcanzan el nivel mínimo en Lengua y 4 de cada 10 en Matemática. En bachillerato, 8 de cada 10 en Lengua y 7 de cada 10 en Matemática. 36.078 estudiantes evaluados</td>
+              <td>2022-2023</td>
+              <td>Nacional (Ineval)</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td><a href="https://www.eluniverso.com/noticias/ecuador/quito-evaluacion-estudiantes-ecuador-nota/">El Universo, 24 de febrero de 2024</a>, que cita a Ineval. El PDF oficial no se pudo descargar en la sesión de respaldo.</td>
+            </tr>
+            <tr id="F3-09" data-tipo="academico">
+              <td>F3-09</td>
+              <th scope="row">Percepción docente universitaria sobre IA y personalización</th>
+              <td class="num">72,2 % percibe beneficios en personalización del aprendizaje; 65,7 % en análisis de datos estudiantiles; 34,3 % la usa activamente; 78,4 % señala falta de formación docente</td>
+              <td>2025</td>
+              <td>245 docentes de universidades ecuatorianas (muestra no censal)</td>
+              <td><span class="tag tag-acad">Académico</span></td>
+              <td><a href="https://revista.gnerando.org/revista/index.php/RCMG/article/view/892">Revista G-nerando (UNEMI), 27 de diciembre de 2025</a>. Misma muestra que F4-07.</td>
+            </tr>
+            <tr id="F3-10" data-tipo="institucional">
+              <td>F3-10</td>
+              <th scope="row">Proyectos UNEMI relacionados</th>
+              <td class="num">«Impacto del uso de la IA en el proceso de enseñanza/aprendizaje en el contexto universitario» (7 profesores, 87,04 % de ejecución). «Formación en competencias digitales para docentes universitarios… carreras de Educación en línea» (10 profesores, 80 %)</td>
+              <td>2025</td>
+              <td>UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UNEMI, Rendición de Cuentas 2025, listado de proyectos de investigación. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F3-11" data-tipo="institucional">
+              <td>F3-11</td>
+              <th scope="row">Oferta académica relacionada</th>
+              <td class="num">UTMACH: Maestría en Educación con mención en Inteligencia Artificial (presencial, en línea e híbrida). UNEMI: Maestría en Inteligencia Artificial para la Educación (en línea)</td>
+              <td>2025</td>
+              <td>UTMACH / UNEMI</td>
+              <td><span class="tag tag-inst">Institucional</span></td>
+              <td>UTMACH, Rendición de Cuentas 2025, oferta de posgrado. UNEMI, Rendición de Cuentas 2025, oferta de posgrado. <a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">PDF UTMACH</a>. <a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">PDF UNEMI</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="f3-graficos">Gráficos de series homogéneas</h3>
+      <p class="prose">El gráfico del BID compara solo las competencias para las que la fuente publica el promedio de 6 países. Práctica pedagógica (47 %) y selección y creación (45 %) van en un gráfico aparte, solo Ecuador. Ser Estudiante y el 40 % de reprobación quedan fuera de los gráficos.</p>
+      <div class="chart-grid two">
+        <figure class="chart span-2">
+          <header>
+            <h4>Nivel básico de competencia digital. Ecuador y promedio de 6 países</h4>
+            <p>F3-01 y F3-02. Escala 0–60 %. Autoevaluación. BID, 9.118 docentes de Ecuador, 2021–2024. En pedagogía, el complemento calculado es 65 % que no alcanza el nivel básico en Ecuador.</p>
+          </header>
+          <div class="bar-group">
+            <p class="bar-group-label">Evaluación</p>
+            <div class="bar-row"><span class="bar-label">Ecuador</span><span class="track"><span class="fill" style="--v: 51; --max: 60"></span></span><span class="bar-value">51 %</span></div>
+            <div class="bar-row"><span class="bar-label">6 países</span><span class="track"><span class="fill gold" style="--v: 42; --max: 60"></span></span><span class="bar-value">42 %</span></div>
+          </div>
+          <div class="bar-group">
+            <p class="bar-group-label">Personalización</p>
+            <div class="bar-row"><span class="bar-label">Ecuador</span><span class="track"><span class="fill" style="--v: 49; --max: 60"></span></span><span class="bar-value">49 %</span></div>
+            <div class="bar-row"><span class="bar-label">6 países</span><span class="track"><span class="fill gold" style="--v: 41; --max: 60"></span></span><span class="bar-value">41 %</span></div>
+          </div>
+          <div class="bar-group">
+            <p class="bar-group-label">Pedagogía (agregado)</p>
+            <div class="bar-row"><span class="bar-label">Ecuador</span><span class="track"><span class="fill" style="--v: 35; --max: 60"></span></span><span class="bar-value">35 %</span></div>
+            <div class="bar-row"><span class="bar-label">6 países</span><span class="track"><span class="fill gold" style="--v: 27; --max: 60"></span></span><span class="bar-value">27 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Solo Ecuador, sin promedio de 6 países en la fuente</h4>
+            <p>F3-01. Escala 0–60 %. No se inventa el comparador regional.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Práctica pedagógica</span><span class="track"><span class="fill" style="--v: 47; --max: 60"></span></span><span class="bar-value">47 %</span></div>
+            <div class="bar-row"><span class="bar-label">Selección y creación</span><span class="track"><span class="fill" style="--v: 45; --max: 60"></span></span><span class="bar-value">45 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UNEMI 2025. Porcentaje en modalidad en línea</h4>
+            <p>F3-04 y F3-05. Escala 0–100 % de la matrícula de ese nivel y semestre.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Grado 1S</span><span class="track"><span class="fill" style="--v: 62.1; --max: 100"></span></span><span class="bar-value">62,1 %</span></div>
+            <div class="bar-row"><span class="bar-label">Grado 2S</span><span class="track"><span class="fill" style="--v: 60.6; --max: 100"></span></span><span class="bar-value">60,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Nivelación 1S</span><span class="track"><span class="fill alt" style="--v: 42.9; --max: 100"></span></span><span class="bar-value">42,9 %</span></div>
+            <div class="bar-row"><span class="bar-label">Nivelación 2S</span><span class="track"><span class="fill alt" style="--v: 46.9; --max: 100"></span></span><span class="bar-value">46,9 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UNEMI. Razón bruta estudiantes/docente en nivelación</h4>
+            <p>F3-03. Escala 0–200. No es el tamaño del paralelo. 10.305 ÷ 60 y 11.712 ÷ 69.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">1S-2025</span><span class="track"><span class="fill gold" style="--v: 171.8; --max: 200"></span></span><span class="bar-value">171,8</span></div>
+            <div class="bar-row"><span class="bar-label">2S-2025</span><span class="track"><span class="fill gold" style="--v: 169.7; --max: 200"></span></span><span class="bar-value">169,7</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Muestra no censal. Percepción de 245 docentes, 2025</h4>
+            <p>F3-09. Escala 0–100 % de esa muestra. No es estadística nacional. Revista G-nerando.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Beneficio en personalización</span><span class="track"><span class="fill" style="--v: 72.2; --max: 100"></span></span><span class="bar-value">72,2 %</span></div>
+            <div class="bar-row"><span class="bar-label">Beneficio en análisis de datos</span><span class="track"><span class="fill" style="--v: 65.7; --max: 100"></span></span><span class="bar-value">65,7 %</span></div>
+            <div class="bar-row"><span class="bar-label">La usa activamente</span><span class="track"><span class="fill warn" style="--v: 34.3; --max: 100"></span></span><span class="bar-value">34,3 %</span></div>
+            <div class="bar-row"><span class="bar-label">Falta de formación</span><span class="track"><span class="fill gold" style="--v: 78.4; --max: 100"></span></span><span class="bar-value">78,4 %</span></div>
+          </div>
+        </figure>
+      </div>
+
+      <h3 id="f3-analisis">Análisis</h3>
+      <div class="prose">
+        <h4>Causas y efectos documentados</h4>
+        <p>Lo que está medido con fuente multilateral es la competencia docente autodeclarada: 49 % en nivel básico de personalización y 51 % en evaluación; en pedagogía, 35 % alcanza el nivel básico. Lo que está medido en UNEMI es la escala: 62,1 % y 60,6 % de la matrícula de grado en línea, y una razón bruta de 171,8 y 169,7 estudiantes por docente en nivelación. Lo que falta es el eslabón directo: horas de calificación, tiempos de retroalimentación y reprobación por asignatura.</p>
+        <p>La prensa atribuye al 40 % de reprobación de la nivelación UNEMI en 2022 el bajo nivel en Matemáticas, Lenguaje, Física y Química, más factores sociales y económicos (F3-07). Ser Estudiante, también en prensa, describe que al terminar la EGB 5 de cada 10 no alcanzan el mínimo en Lengua y 4 de cada 10 en Matemática, y que en bachillerato son 8 de cada 10 y 7 de cada 10 (F3-08, 36.078 estudiantes evaluados). Es contexto de aprendizaje previo, del sistema escolar, y queda pendiente el PDF de Ineval.</p>
+        <h4>Pertinencia del componente de IA</h4>
+        <p>Entre los cuatro frentes, este es el que nombra la personalización como problema. La misma muestra académica que reporta beneficio percibido (72,2 %) reporta uso activo bajo (34,3 %) y falta de formación (78,4 %). UNEMI ya tiene en ejecución un proyecto sobre el impacto de la IA en la enseñanza universitaria (7 profesores, 87,04 %) y otro de competencias digitales para carreras de Educación en línea (10 profesores, 80 %). Un proyecto nuevo tendría que declarar esa vecindad para no duplicar sin decirlo. El diseño del componente —y el consentimiento para analítica del aprendizaje— no está en este diagnóstico.</p>
+        <h4>Grupos prioritarios</h4>
+        <p>Las fuentes de este frente no desagregan personalización, modalidad en línea ni competencia docente por discapacidad, pueblo o ruralidad. La atención a grupos prioritarios, si el grupo elige este frente, hay que construirla con datos internos o articulándola a los frentes 1, 2 o 4, donde esa desagregación sí existe. El 40 % de prensa menciona factores sociales y económicos sin cuantificarlos por grupo.</p>
+      </div>
+      <h3 id="f3-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <ul class="checklist">
+        <li>Tasa de reprobación por asignatura, periodo y modalidad; asignaturas de alta reprobación (lista corta de 5 a 10).</li>
+        <li>Tamaño real de paralelos; horas docentes dedicadas a calificar y retroalimentar; tiempos de retroalimentación.</li>
+        <li>Datos de uso del LMS (Moodle o aula virtual), banco de actividades y rúbricas disponibles.</li>
+        <li>Autorización de datos y consentimiento para analítica del aprendizaje.</li>
+      </ul>
+    </section>
+
+    <section class="tab-panel" id="frente-4" data-panel="frente-4" role="tabpanel" aria-labelledby="tab-frente-4">
+      <h2><span class="kicker">Frente 4</span>Brecha de competencias digitales, pensamiento crítico y uso ético de IA</h2>
+      <p class="lede">El acceso básico mejoró: el analfabetismo digital nacional bajó de 11,5 % en 2016 a 2,1 % en julio de 2025. Formular el problema solo como falta de acceso queda débil. Lo documentado se desplaza a la competencia pedagógica docente, a la gobernanza del uso de IA y a brechas que sí persisten: territorio e ingreso.</p>
+      <nav class="subnav" aria-label="Dentro del frente 4">
+        <a href="#f4-indicadores">Indicadores</a>
+        <a href="#f4-graficos">Gráficos</a>
+        <a href="#f4-analisis">Análisis</a>
+        <a href="#f4-internos">Datos internos</a>
+      </nav>
+      <h3 id="f4-indicadores">Indicadores verificados</h3>
+      <div class="filters" data-filter-group="tabla-f4">
+        <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
+        <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
+        <button type="button" data-filter="institucional" aria-pressed="false">Institucional</button>
+        <button type="button" data-filter="academico" aria-pressed="false">Académico</button>
+        <button type="button" data-filter="prensa" aria-pressed="false">Prensa</button>
+        <button type="button" data-filter="calculo" aria-pressed="false">Cálculo propio</button>
+        <span class="filter-count" aria-live="polite">10 indicadores</span>
+      </div>
+      <div class="table-scroll">
+        <table id="tabla-f4">
+          <caption>Frente 4. Diez indicadores. F4-09 y F4-10 son prensa y no se grafican.</caption>
+          <thead>
+            <tr>
+              <th scope="col">ID</th>
+              <th scope="col">Indicador</th>
+              <th scope="col">Valor</th>
+              <th scope="col">Año</th>
+              <th scope="col">Ámbito</th>
+              <th scope="col">Tipo</th>
+              <th scope="col">Fuente</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr id="F4-01" data-tipo="oficial">
+              <td>F4-01</td>
+              <th scope="row">Hogares con computadora de escritorio, laptop o tablet</th>
+              <td class="num">Nacional 32,7 %; urbano 39,6 %; rural 16,2 %; quintil 1 11,6 %; quintil 5 57,8 %. Total 5.256.715 hogares</td>
+              <td>Julio 2025</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Sociales/TIC/2025/202507_Tecnologia_de_la_Informacion_y_Comunicacion-TICs.pdf">INEC, Tecnologías de la información y comunicación, ENEMDU julio 2025</a>.</td>
+            </tr>
+            <tr id="F4-02" data-tipo="oficial">
+              <td>F4-02</td>
+              <th scope="row">Hogares con acceso a internet</th>
+              <td class="num">Nacional 71,3 %; urbano 76,6 %; rural 58,7 %; quintil 1 50,8 %; quintil 5 84,3 %; indígena 46,1 %. 1.506.422 hogares sin acceso</td>
+              <td>Julio 2025</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>INEC, mismo documento. <a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Sociales/TIC/2025/202507_Tecnologia_de_la_Informacion_y_Comunicacion-TICs.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F4-03" data-tipo="oficial">
+              <td>F4-03</td>
+              <th scope="row">Analfabetismo digital (15 a 49 años)</th>
+              <td class="num">Nacional 2,1 % (2016: 11,5 %); urbano 0,8 %; rural 5,6 % (2016: 22,0 %); quintil 1 7,4 %; sin instrucción 11,1 %; indígena 10,0 %</td>
+              <td>Julio 2025</td>
+              <td>Nacional</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>INEC, mismo documento. Definición: sin celular activado y sin uso de computadora ni de internet en 12 meses. <a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Sociales/TIC/2025/202507_Tecnologia_de_la_Informacion_y_Comunicacion-TICs.pdf">PDF</a>.</td>
+            </tr>
+            <tr id="F4-04" data-tipo="oficial">
+              <td>F4-04</td>
+              <th scope="row">Docentes de Ecuador con nivel básico de competencia digital</th>
+              <td class="num">Pedagogía 35 %; ciudadanía digital 40 %; desarrollo profesional 51 %. Dentro de ciudadanía digital: uso seguro 41 %, uso responsable 48 %, uso crítico 52 %, inclusión 56 %</td>
+              <td>2021–2024</td>
+              <td>Ecuador, 9.118 docentes</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td>BID, IDB-TN-3160. <a href="https://teachertaskforce.org/sites/default/files/2025-11/An-Approach-to-Teachers-Digital-Competency-in-Latin-America_compressed.pdf">PDF</a>. Límite: autoevaluación. El BID advierte que el nivel en desarrollo profesional puede estar influido por cursos masivos en línea.</td>
+            </tr>
+            <tr id="F4-05" data-tipo="oficial">
+              <td>F4-05</td>
+              <th scope="row">Adopción de IA en educación superior de América Latina y el Caribe</th>
+              <td class="num">87 % de las instituciones usa IA en al menos un área; 74 % en enseñanza y aprendizaje; 57 % en investigación; 26 % tiene estrategia formal de IA. Uno de cada dos estudiantes se siente confundido sobre el uso adecuado. Las instituciones públicas enfrentan mayores limitaciones</td>
+              <td>Presentado el 9-sep-2026</td>
+              <td>200 instituciones de educación superior de 19 países</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://www.iesalc.unesco.org/es/articles/nuevo-estudio-de-unesco-iesalc-revela-una-amplia-adopcion-de-la-ia-en-la-educacion-superior-de">UNESCO IESALC, «Implementación de la IA en la educación superior en ALC»</a>. Ámbito regional, no cifra nacional de Ecuador. «Uno de cada dos» se deja en esa frase y no se convierte en un 50 % gráfico.</td>
+            </tr>
+            <tr id="F4-06" data-tipo="oficial">
+              <td>F4-06</td>
+              <th scope="row">Orientaciones formales sobre IA generativa</th>
+              <td class="num">Menos del 10 % de más de 450 escuelas y universidades había desarrollado políticas o directrices formales</td>
+              <td>2023</td>
+              <td>Mundial</td>
+              <td><span class="tag tag-oficial">Oficial</span></td>
+              <td><a href="https://www.unesco.org/es/articles/una-encuesta-de-la-unesco-revela-que-menos-del-10-de-las-escuelas-y-universidades-disponen-de">UNESCO, 8 de junio de 2023</a>. No es el mismo estudio ni el mismo año que F4-05. No se grafica: es un «menos del 10 %», no un punto.</td>
+            </tr>
+            <tr id="F4-07" data-tipo="academico">
+              <td>F4-07</td>
+              <th scope="row">Percepción y uso de IA por docentes universitarios de Ecuador</th>
+              <td class="num">68,6 % la percibe como herramienta valiosa; 34,3 % la usa activamente. Limitaciones: falta de formación 78,4 %, preocupaciones éticas 71,4 %, infraestructura insuficiente 69,8 %</td>
+              <td>2025</td>
+              <td>245 docentes (muestra no censal)</td>
+              <td><span class="tag tag-acad">Académico</span></td>
+              <td>G-nerando. Misma fuente y misma muestra que F3-09. <a href="https://revista.gnerando.org/revista/index.php/RCMG/article/view/892">Artículo</a>.</td>
+            </tr>
+            <tr id="F4-08" data-tipo="academico">
+              <td>F4-08</td>
+              <th scope="row">Docentes de la Universidad de Guayaquil y la IA</th>
+              <td class="num">53 % se ubica en conocimiento «medio» y 29 % en «alto o muy alto»; 63 % recibió formación específica en IA</td>
+              <td>2024</td>
+              <td>Universidad de Guayaquil</td>
+              <td><span class="tag tag-acad">Académico</span></td>
+              <td><a href="https://www.redalyc.org/journal/6879/687982588013/html/">Redalyc, «Usos y perspectivas de la IA en la comunidad de profesores de la Universidad de Guayaquil»</a>, publicado el 15 de enero de 2025. No es UTMACH ni UNEMI ni una cifra nacional.</td>
+            </tr>
+            <tr id="F4-09" data-tipo="prensa">
+              <td>F4-09</td>
+              <th scope="row">Orientaciones del Ministerio de Educación para el uso pedagógico de IA</th>
+              <td class="num">Documento «Orientaciones para el uso pedagógico de herramientas de Inteligencia Artificial en el proceso de enseñanza aprendizaje que garanticen el uso efectivo y ético en el aula»</td>
+              <td>Nota del 23-dic-2025</td>
+              <td>Nacional, sistema escolar</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td><a href="https://www.lahora.com.ec/sociedad/inteligencias-artificiales-sugeridas-por-el-mineduc-para-procesos-de-aprendizaje-20251223-0022.html">La Hora</a> describe un documento oficial. La página del repositorio institucional no se pudo abrir en la sesión de respaldo.</td>
+            </tr>
+            <tr id="F4-10" data-tipo="prensa">
+              <td>F4-10</td>
+              <th scope="row">Abandono escolar (contexto del sistema escolar)</th>
+              <td class="num">72.644 abandonos y tasa de 1,75 % sobre 4.106.819 matriculados; 83,5 % en instituciones fiscales</td>
+              <td>2023-2024</td>
+              <td>Nacional, sistema escolar</td>
+              <td><span class="tag tag-prensa">Prensa · verificar</span></td>
+              <td><a href="https://lupa.com.ec/explicativos/cifras-abandono-escolar-ecuador/">Lupa Media, 21 de marzo de 2025</a>, que cita al Ministerio de Educación. No es deserción universitaria.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="f4-graficos">Gráficos de series homogéneas</h3>
+      <div class="chart-grid two">
+        <figure class="chart">
+          <header>
+            <h4>Hogares con computadora. ENEMDU julio 2025</h4>
+            <p>F4-01. Escala 0–100 %. Escritorio, laptop o tablet. 5.256.715 hogares en el total nacional.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Nacional</span><span class="track"><span class="fill" style="--v: 32.7; --max: 100"></span></span><span class="bar-value">32,7 %</span></div>
+            <div class="bar-row"><span class="bar-label">Urbano</span><span class="track"><span class="fill" style="--v: 39.6; --max: 100"></span></span><span class="bar-value">39,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Rural</span><span class="track"><span class="fill warn" style="--v: 16.2; --max: 100"></span></span><span class="bar-value">16,2 %</span></div>
+            <div class="bar-row"><span class="bar-label">Quintil 1</span><span class="track"><span class="fill warn" style="--v: 11.6; --max: 100"></span></span><span class="bar-value">11,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Quintil 5</span><span class="track"><span class="fill" style="--v: 57.8; --max: 100"></span></span><span class="bar-value">57,8 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Hogares con internet. ENEMDU julio 2025</h4>
+            <p>F4-02. Escala 0–100 %. 1.506.422 hogares sin acceso. La desagregación indígena está en internet y no en el gráfico de computadora, porque la fuente no la publica ahí.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Nacional</span><span class="track"><span class="fill" style="--v: 71.3; --max: 100"></span></span><span class="bar-value">71,3 %</span></div>
+            <div class="bar-row"><span class="bar-label">Urbano</span><span class="track"><span class="fill" style="--v: 76.6; --max: 100"></span></span><span class="bar-value">76,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Rural</span><span class="track"><span class="fill" style="--v: 58.7; --max: 100"></span></span><span class="bar-value">58,7 %</span></div>
+            <div class="bar-row"><span class="bar-label">Quintil 1</span><span class="track"><span class="fill" style="--v: 50.8; --max: 100"></span></span><span class="bar-value">50,8 %</span></div>
+            <div class="bar-row"><span class="bar-label">Quintil 5</span><span class="track"><span class="fill" style="--v: 84.3; --max: 100"></span></span><span class="bar-value">84,3 %</span></div>
+            <div class="bar-row"><span class="bar-label">Indígena</span><span class="track"><span class="fill warn" style="--v: 46.1; --max: 100"></span></span><span class="bar-value">46,1 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Analfabetismo digital, 15 a 49 años. 2016 y julio 2025</h4>
+            <p>F4-03. Escala 0–25 %. Solo nacional y rural tienen los dos años en la fuente. Misma definición.</p>
+          </header>
+          <div class="bar-group">
+            <p class="bar-group-label">Nacional</p>
+            <div class="bar-row"><span class="bar-label">2016</span><span class="track"><span class="fill gold" style="--v: 11.5; --max: 25"></span></span><span class="bar-value">11,5 %</span></div>
+            <div class="bar-row"><span class="bar-label">Julio 2025</span><span class="track"><span class="fill" style="--v: 2.1; --max: 25"></span></span><span class="bar-value">2,1 %</span></div>
+          </div>
+          <div class="bar-group">
+            <p class="bar-group-label">Rural</p>
+            <div class="bar-row"><span class="bar-label">2016</span><span class="track"><span class="fill gold" style="--v: 22.0; --max: 25"></span></span><span class="bar-value">22,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">Julio 2025</span><span class="track"><span class="fill" style="--v: 5.6; --max: 25"></span></span><span class="bar-value">5,6 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Analfabetismo digital en julio 2025, por grupo</h4>
+            <p>F4-03. Escala 0–15 %. Un solo año. Definición de 15 a 49 años.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Nacional</span><span class="track"><span class="fill" style="--v: 2.1; --max: 15"></span></span><span class="bar-value">2,1 %</span></div>
+            <div class="bar-row"><span class="bar-label">Urbano</span><span class="track"><span class="fill" style="--v: 0.8; --max: 15"></span></span><span class="bar-value">0,8 %</span></div>
+            <div class="bar-row"><span class="bar-label">Rural</span><span class="track"><span class="fill" style="--v: 5.6; --max: 15"></span></span><span class="bar-value">5,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">Quintil 1</span><span class="track"><span class="fill warn" style="--v: 7.4; --max: 15"></span></span><span class="bar-value">7,4 %</span></div>
+            <div class="bar-row"><span class="bar-label">Indígena</span><span class="track"><span class="fill warn" style="--v: 10.0; --max: 15"></span></span><span class="bar-value">10,0 %</span></div>
+            <div class="bar-row"><span class="bar-label">Sin instrucción</span><span class="track"><span class="fill warn" style="--v: 11.1; --max: 15"></span></span><span class="bar-value">11,1 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Docentes de Ecuador. Tres áreas, nivel básico</h4>
+            <p>F4-04. Escala 0–70 %. Autoevaluación BID. Pedagogía repite el 35 % de F3-02: es el mismo estudio, no una confirmación independiente.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Pedagogía</span><span class="track"><span class="fill warn" style="--v: 35; --max: 70"></span></span><span class="bar-value">35 %</span></div>
+            <div class="bar-row"><span class="bar-label">Ciudadanía digital</span><span class="track"><span class="fill" style="--v: 40; --max: 70"></span></span><span class="bar-value">40 %</span></div>
+            <div class="bar-row"><span class="bar-label">Desarrollo profesional</span><span class="track"><span class="fill gold" style="--v: 51; --max: 70"></span></span><span class="bar-value">51 %</span></div>
+          </div>
+          <p class="scale">El BID advierte que desarrollo profesional puede estar influido por cursos masivos en línea.</p>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Dentro de ciudadanía digital</h4>
+            <p>F4-04. Escala 0–70 %. Subdimensiones del mismo instrumento. No se promedian con las tres áreas del gráfico anterior.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Uso seguro</span><span class="track"><span class="fill" style="--v: 41; --max: 70"></span></span><span class="bar-value">41 %</span></div>
+            <div class="bar-row"><span class="bar-label">Uso responsable</span><span class="track"><span class="fill" style="--v: 48; --max: 70"></span></span><span class="bar-value">48 %</span></div>
+            <div class="bar-row"><span class="bar-label">Uso crítico</span><span class="track"><span class="fill" style="--v: 52; --max: 70"></span></span><span class="bar-value">52 %</span></div>
+            <div class="bar-row"><span class="bar-label">Inclusión</span><span class="track"><span class="fill" style="--v: 56; --max: 70"></span></span><span class="bar-value">56 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>UNESCO IESALC. Adopción de IA en educación superior, ALC</h4>
+            <p>F4-05. Escala 0–100 %. 200 instituciones, 19 países. Presentado el 9 de septiembre de 2026. Cada barra es una pregunta distinta del mismo estudio.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Usa IA en al menos un área</span><span class="track"><span class="fill" style="--v: 87; --max: 100"></span></span><span class="bar-value">87 %</span></div>
+            <div class="bar-row"><span class="bar-label">Enseñanza y aprendizaje</span><span class="track"><span class="fill" style="--v: 74; --max: 100"></span></span><span class="bar-value">74 %</span></div>
+            <div class="bar-row"><span class="bar-label">Investigación</span><span class="track"><span class="fill" style="--v: 57; --max: 100"></span></span><span class="bar-value">57 %</span></div>
+            <div class="bar-row"><span class="bar-label">Estrategia formal de IA</span><span class="track"><span class="fill warn" style="--v: 26; --max: 100"></span></span><span class="bar-value">26 %</span></div>
+          </div>
+          <p class="scale">En texto, el mismo estudio: uno de cada dos estudiantes se siente confundido sobre el uso adecuado de la IA, y las instituciones públicas enfrentan mayores limitaciones. La encuesta mundial de 2023 (menos del 10 % con directrices, más de 450 escuelas y universidades) es otra fuente y otro año.</p>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Misma muestra de 245 docentes. Uso y límites</h4>
+            <p>F4-07. Escala 0–100 % de la muestra, no del país. El 34,3 % y el 78,4 % repiten F3-09.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">La percibe valiosa</span><span class="track"><span class="fill" style="--v: 68.6; --max: 100"></span></span><span class="bar-value">68,6 %</span></div>
+            <div class="bar-row"><span class="bar-label">La usa activamente</span><span class="track"><span class="fill warn" style="--v: 34.3; --max: 100"></span></span><span class="bar-value">34,3 %</span></div>
+            <div class="bar-row"><span class="bar-label">Falta de formación</span><span class="track"><span class="fill gold" style="--v: 78.4; --max: 100"></span></span><span class="bar-value">78,4 %</span></div>
+            <div class="bar-row"><span class="bar-label">Preocupaciones éticas</span><span class="track"><span class="fill gold" style="--v: 71.4; --max: 100"></span></span><span class="bar-value">71,4 %</span></div>
+            <div class="bar-row"><span class="bar-label">Infraestructura insuficiente</span><span class="track"><span class="fill gold" style="--v: 69.8; --max: 100"></span></span><span class="bar-value">69,8 %</span></div>
+          </div>
+        </figure>
+        <figure class="chart">
+          <header>
+            <h4>Universidad de Guayaquil, 2024. Muestra académica</h4>
+            <p>F4-08. Escala 0–100 %. Una universidad, no el sistema. Publicado el 15 de enero de 2025.</p>
+          </header>
+          <div class="bars">
+            <div class="bar-row"><span class="bar-label">Conocimiento medio</span><span class="track"><span class="fill" style="--v: 53; --max: 100"></span></span><span class="bar-value">53 %</span></div>
+            <div class="bar-row"><span class="bar-label">Alto o muy alto</span><span class="track"><span class="fill" style="--v: 29; --max: 100"></span></span><span class="bar-value">29 %</span></div>
+            <div class="bar-row"><span class="bar-label">Recibió formación en IA</span><span class="track"><span class="fill gold" style="--v: 63; --max: 100"></span></span><span class="bar-value">63 %</span></div>
+          </div>
+        </figure>
+      </div>
+
+      <h3 id="f4-analisis">Análisis</h3>
+      <div class="prose">
+        <h4>Causas y efectos documentados</h4>
+        <p>El hallazgo central del diagnóstico es un desplazamiento. El analfabetismo digital de 15 a 49 años pasó de 11,5 % (2016) a 2,1 % (julio 2025) a escala nacional, y de 22,0 % a 5,6 % en el área rural. Al mismo tiempo, solo el 16,2 % de los hogares rurales tiene computadora y el 11,6 % del quintil 1; el acceso a internet indígena es 46,1 %, frente a 84,3 % en el quintil 5. El efecto de tratar «la brecha digital» como falta general de acceso sería perder esas dos capas: la competencia y la desigualdad que permanece.</p>
+        <p>En docentes, el nivel básico es 35 % en pedagogía, 40 % en ciudadanía digital y 51 % en desarrollo profesional, con la advertencia del BID sobre los cursos masivos. Dentro de ciudadanía digital, el uso seguro es el subindicador más bajo de los cuatro citados (41 %). En la región, la adopción de IA en educación superior es amplia (87 % en al menos un área; 74 % en enseñanza) y la estrategia formal es minoritaria (26 %). Uno de cada dos estudiantes, en ese estudio, se siente confundido sobre el uso adecuado. En 2023, a escala mundial, menos del 10 % de más de 450 escuelas y universidades tenía directrices formales: es otro estudio.</p>
+        <h4>Pertinencia del componente de IA</h4>
+        <p>Este frente es el que tiene el uso ético y la gobernanza como objeto, no como anexo. El componente de IA sería pertinente si produjera capacidades y reglas de uso —docentes y estudiantes— allí donde la adopción ya ocurre y la estrategia formal es escasa. Las muestras ecuatorianas (245 docentes; Universidad de Guayaquil) no sustituyen una línea base de UTMACH y UNEMI. El documento del Ministerio de Educación sobre uso pedagógico ético está descrito por la prensa; el PDF oficial sigue pendiente. UNEMI reporta un proyecto de formación en competencias digitales para carreras de Educación en línea al 80 % de ejecución (F3-10): vecindad que el grupo tendría que declarar.</p>
+        <h4>Grupos prioritarios</h4>
+        <p>ENEMDU julio 2025 documenta rural, quintil 1, indígena y población sin instrucción. El abandono escolar de F4-10 (72.644 abandonos, 1,75 % sobre 4.106.819 matriculados, 83,5 % en instituciones fiscales, 2023-2024) es contexto de prensa del sistema escolar, no una tasa universitaria y no un gráfico de esta página. No reemplaza la evidencia de discapacidad del frente 2.</p>
+      </div>
+      <h3 id="f4-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <ul class="checklist">
+        <li>Diagnóstico de competencias digitales docentes (marco DigCompEdu o UNESCO ICT-CFT) en ambas universidades y en las instituciones fiscales aliadas de El Oro y Guayas.</li>
+        <li>Uso real de IA por estudiantes y docentes, políticas institucionales de IA vigentes, casos de integridad académica.</li>
+        <li>Indicadores TIC provinciales (El Oro, Guayas) y de las instituciones educativas aliadas.</li>
+      </ul>
+    </section>
+
+    <section class="fixed" id="criterios">
+      <h2><span class="kicker">Sección fija</span>Criterios de decisión del grupo</h2>
+      <p class="lede">Preguntas para cerrar la reunión. Están armadas con la rúbrica, los productos mínimos y los huecos que el diagnóstico ya marca. No eligen el frente por el grupo.</p>
+      <ol class="checklist">
+        <li><strong>Evidencia citable antes del 31 de diciembre.</strong> ¿El problema del frente se sostiene con filas oficiales o institucionales, sin las filas de prensa? Si la respuesta depende de Ecuavisa, Teleamazonas, Expreso, El Universo, La Hora o Lupa Media, esa verificación entra en los 18 días.</li>
+        <li><strong>Series que se citan por separado.</strong> ¿La redacción distingue Senescyt (corte 28/09/2021) de CES (cortes 2024 y 2025), la permanencia interna UTMACH de la retención SIIES, y el Censo de los registros de discapacidad?</li>
+        <li><strong>La IA como medio.</strong> El objetivo 3.1 y el Área 1 piden tecnologías e inteligencia artificial aplicadas al problema. ¿El componente necesita datos que todavía no están liberados (frentes 1 y 3) o puede arrancar con evidencia pública y una línea base por construir (frentes 2 y 4)?</li>
+        <li><strong>Diez puntos de grupos prioritarios.</strong> ¿Hay una desagregación ya escrita (sexo, autoidentificación, discapacidad, rural, quintil, indígena) o habría que pedirla? El frente 3 es el que hoy no la tiene en las fuentes reunidas.</li>
+        <li><strong>El dato interno de esta semana.</strong> Cada frente trae su lista. Pedirla ahora cambia el diseño; pedirla después del cierre la deja fuera de la postulación.</li>
+        <li><strong>Productos en 24–36 meses y hasta USD 100.000,00 referenciales.</strong> Dos artículos de cuartil 3 con doble filiación, un evento, un producto de vinculación, dos titulaciones, un registro en proceso y un producto adicional. Las becas, los salarios permanentes, las obras, el alquiler y los materiales de oficina no se financian.</li>
+        <li><strong>Equipo mínimo, todavía sin nombres en este documento.</strong> Dos directores a tiempo completo, uno por universidad, con al menos un año de experiencia en proyectos y al día con compromisos previos. Dos codirectores a tiempo completo. Investigadores asociados: «obligatorio en hasta máximo 3 por cada institución». Estudiantes de grado y de posgrado: «obligatorio en hasta máximo 2 por cada institución». Un docente solo puede presentar una propuesta como investigador principal. Cada integrante evidencia al menos un producto.</li>
+        <li><strong>Ética y protección de datos.</strong> Las bases piden tramitar avales de ética cuando el proyecto lo requiera. Los frentes 1 y 3 lo dejan escrito como condición para usar datos estudiantiles.</li>
+        <li><strong>Vecindad con lo que UNEMI ya ejecuta.</strong> Hay un curso de formación inclusiva (23/05/2025), un proyecto de IA en enseñanza al 87,04 % y uno de competencias digitales al 80 %. Si el frente elegido se les parece, la propuesta tiene que decir en qué se diferencia.</li>
+        <li><strong>Calibrar la hipótesis, no adoptarla.</strong> La tabla de «respaldo alto / parcial / por construir» se reescribe en la reunión. Ninguna celda vale puntos. El mínimo de 80/100 lo ponen pares externos.</li>
+      </ol>
+      <div class="callout">
+        <p class="label">Consultas de la convocatoria, según las bases</p>
+        <p><a href="mailto:investigacion@utmachala.edu.ec">investigacion@utmachala.edu.ec</a> (DIDI-UTMACH) y <a href="mailto:investigacion@unemi.edu.ec">investigacion@unemi.edu.ec</a>. En el PDF, el paréntesis de la segunda dirección dice «Decanato de Investigación-UTMACH»; el resto del documento asigna ese correo al Decanato de Investigación de la UNEMI. Dependencias responsables: Dirección de Investigación, Desarrollo e Innovación de la UTMACH y Decanato de Investigación de la UNEMI. Bases versión 1.0.</p>
+      </div>
+    </section>
+
+    <section class="fixed" id="pendientes">
+      <h2><span class="kicker">Sección fija</span>Fuentes pendientes de verificar</h2>
+      <p class="prose">Quedaron fuera de los gráficos, o dentro de una fila marcada, porque el respaldo del 13 de diciembre de 2026 no pudo abrir el original o porque la cifra llegó por un medio de comunicación.</p>
+      <ul class="checklist">
+        <li>Informes nacionales Ser Estudiante 2022-2023 y 2023-2024 de Ineval (PDF en cloud.evaluacion.gob.ec). La descarga falló. Por eso F3-08 se apoya en El Universo. Verificar antes de citar.</li>
+        <li>«Ethical Use of Generative Artificial Intelligence Among Ecuadorian University Students» (MDPI Sustainability 17(10):4435, 2025). Apareció en la búsqueda y la página no pudo abrirse. Revisar si aporta cifras de estudiantes. No hay URL en el respaldo: no se inventa aquí.</li>
+        <li>Orientaciones de uso pedagógico de IA del Ministerio de Educación en el repositorio institucional (recursos.educacion.gob.ec). Aparece en búsqueda; la página no se abrió. Es el original que La Hora describe en F4-09.</li>
+        <li>Informe del Senescyt sobre nivelación 2022, insumo del CES, citado por Expreso (F1-15 y F3-07). No se localizó el documento. Ahí está el «40 %» y el 71,14 % de aprobación sobre 134.097 matriculados.</li>
+        <li>Indicadores provinciales de TIC y de educación superior para El Oro y Guayas (Censo 2022 vía Redatam del INEC). No se consultaron en esa sesión. El frente 4 los pide como dato interno o como consulta pendiente.</li>
+        <li>Notas ya incorporadas y aún no verificadas en fuente primaria: <a href="#F1-07">F1-07 Ecuavisa</a>, <a href="#F1-08">F1-08 Teleamazonas</a>, <a href="#F1-15">F1-15 y F3-07 Expreso</a>, <a href="#F3-08">F3-08 El Universo</a>, <a href="#F4-09">F4-09 La Hora</a>, <a href="#F4-10">F4-10 Lupa Media</a>. Odismet (<a href="#F2-05">F2-05</a>) sí se leyó como análisis del censo; falta confirmar la fecha exacta de la publicación.</li>
+      </ul>
+
+      <h3>Trazabilidad de los cálculos propios</h3>
+      <ul class="checklist">
+        <li>F1-10: 2.569 ÷ 3.158 = 81,35 %; 2.832 ÷ 3.411 = 83,03 %; 2.748 ÷ 3.826 = 71,82 %; 4.043 ÷ 4.776 = 84,65 %. Brechas: 589; 579; 1.078; 733.</li>
+        <li>F2-08: 5.364 ÷ 841.403 = 0,64 %. F2-09: 104 ÷ 16.295 = 0,64 %. F2-11: 692 ÷ 49.913 = 1,39 %; 724 ÷ 48.917 = 1,48 %.</li>
+        <li>F3-03: 10.305 ÷ 60 = 171,8; 11.712 ÷ 69 = 169,7.</li>
+        <li>F3-04: 31.007 ÷ 49.913 = 62,1 %; 29.656 ÷ 48.917 = 60,6 %. F3-05: 4.425 ÷ 10.305 = 42,9 %; 5.487 ÷ 11.712 = 46,9 %.</li>
+        <li>F3-02: 100 % − 35 % = 65 % sin nivel básico en pedagogía, Ecuador.</li>
+      </ul>
+
+      <h3>Enlaces tal como constan en el respaldo</h3>
+      <ul class="src-list">
+        <li><a href="https://www.ces.gob.ec/wp-content/uploads/2025/12/Plan-de-Desarrollo-2025_.pdf">CES, Plan de Desarrollo 2025</a></li>
+        <li><a href="https://siau.senescyt.gob.ec/wp-content/uploads/2023/01/Estudio-Indicadores-PND_0123.pdf">Senescyt, Estudio Indicadores PND</a></li>
+        <li><a href="https://www.ecuavisa.com/sociedad/desercion-universitaria-ecuador-afecta-150-mil-jovenes-20260426-0039.html">Ecuavisa, 26 de abril de 2026</a></li>
+        <li><a href="https://www.teleamazonas.com/estudio-senescyt-desercion-universitaria-ecuador/">Teleamazonas</a></li>
+        <li><a href="https://www.utmachala.edu.ec/archivos/filesportal/2026/Rendicion_de_Cuentas_2025/Rendici%C3%B3n_de_Cuentas_2025._Informe_Preliminar.pdf">UTMACH, Rendición de Cuentas 2025, informe preliminar</a></li>
+        <li><a href="https://www.unemi.edu.ec/wp-content/uploads/2026/04/3.-Informe-de-Rendicion-de-Cuentas-2025.pdf">UNEMI, Informe de Rendición de Cuentas 2025</a></li>
+        <li><a href="https://www.expreso.ec/actualidad/siete-aspirantes-logran-cupo-siete-reprueban-nivelacion-198332.html">Expreso, 28 de abril de 2024</a></li>
+        <li><a href="https://revistalatam.redilat.org/index.php/lt/article/view/factores-socioeconomicos-inciden-desercion-universitaria-carrera">Revista LATAM, deserción en Economía, UTMACH</a></li>
+        <li><a href="https://www.censoecuador.gob.ec/wp-content/uploads/2024/12/Dificultades_Funcionales_CPV_Dic2024.pdf">INEC, Censo 2022, dificultades funcionales</a></li>
+        <li><a href="https://educacion.gob.ec/mas-de-50-mil-estudiantes-con-discapacidad-reciben-atencion-educativa-inclusiva/">Ministerio de Educación, estudiantes con discapacidad</a></li>
+        <li><a href="https://www.odismet.org/blog/la-mayoria-de-los-estudiantes-con-discapacidad-se-forma-en-escuelas-publicas-de-ecuador">Odismet</a></li>
+        <li><a href="https://teachertaskforce.org/sites/default/files/2025-11/An-Approach-to-Teachers-Digital-Competency-in-Latin-America_compressed.pdf">BID, IDB-TN-3160</a></li>
+        <li><a href="https://www.eluniverso.com/noticias/ecuador/quito-evaluacion-estudiantes-ecuador-nota/">El Universo, 24 de febrero de 2024</a></li>
+        <li><a href="https://revista.gnerando.org/revista/index.php/RCMG/article/view/892">Revista G-nerando</a></li>
+        <li><a href="https://www.ecuadorencifras.gob.ec/documentos/web-inec/Estadisticas_Sociales/TIC/2025/202507_Tecnologia_de_la_Informacion_y_Comunicacion-TICs.pdf">INEC, ENEMDU TIC julio 2025</a></li>
+        <li><a href="https://www.iesalc.unesco.org/es/articles/nuevo-estudio-de-unesco-iesalc-revela-una-amplia-adopcion-de-la-ia-en-la-educacion-superior-de">UNESCO IESALC</a></li>
+        <li><a href="https://www.unesco.org/es/articles/una-encuesta-de-la-unesco-revela-que-menos-del-10-de-las-escuelas-y-universidades-disponen-de">UNESCO, 8 de junio de 2023</a></li>
+        <li><a href="https://www.redalyc.org/journal/6879/687982588013/html/">Redalyc, Universidad de Guayaquil</a></li>
+        <li><a href="https://www.lahora.com.ec/sociedad/inteligencias-artificiales-sugeridas-por-el-mineduc-para-procesos-de-aprendizaje-20251223-0022.html">La Hora, 23 de diciembre de 2025</a></li>
+        <li><a href="https://lupa.com.ec/explicativos/cifras-abandono-escolar-ecuador/">Lupa Media, 21 de marzo de 2025</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site">
+    <div class="wrap">
+      <p>Notas de trabajo del 13 de diciembre de 2026. Los 18 días hasta el cierre se cuentan a esa fecha; si la página se revisa después, hay que actualizar el recordatorio. Cifras limitadas al diagnóstico de fuentes y a las bases versión 1.0 de la convocatoria conjunta. Elaborado como apoyo de PAIDEIA para Jorge Luis Armijos Carrión, Director UTMACH, y el grupo UTMACH–UNEMI.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll("[data-tab]"));
+      var panels = Array.prototype.slice.call(document.querySelectorAll("[data-panel]"));
+
+      function activate(id, push) {
+        tabs.forEach(function (tab) {
+          var on = tab.getAttribute("data-tab") === id;
+          tab.setAttribute("aria-selected", on ? "true" : "false");
+          tab.tabIndex = on ? 0 : -1;
+        });
+        panels.forEach(function (panel) {
+          panel.classList.toggle("is-active", panel.getAttribute("data-panel") === id);
+        });
+        if (push) {
+          if (history.replaceState) history.replaceState(null, "", "#" + id);
+          else location.hash = id;
+        }
+      }
+
+      var start = (location.hash || "").replace("#", "");
+      if (document.getElementById(start) && document.getElementById(start).getAttribute("data-panel")) {
+        activate(start, false);
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          activate(tab.getAttribute("data-tab"), true);
+          var panel = document.getElementById(tab.getAttribute("aria-controls"));
+          if (panel) panel.scrollIntoView({ block: "start" });
+        });
+      });
+
+      document.querySelector("[role='tablist']").addEventListener("keydown", function (event) {
+        var current = tabs.findIndex(function (tab) { return tab.getAttribute("aria-selected") === "true"; });
+        if (current < 0) return;
+        var next = current;
+        if (event.key === "ArrowRight") next = (current + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") next = (current - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") next = 0;
+        else if (event.key === "End") next = tabs.length - 1;
+        else return;
+        event.preventDefault();
+        tabs[next].focus();
+        activate(tabs[next].getAttribute("data-tab"), true);
+      });
+
+      window.addEventListener("hashchange", function () {
+        var id = (location.hash || "").replace("#", "");
+        var node = document.getElementById(id);
+        if (node && node.getAttribute("data-panel")) activate(id, false);
+      });
+
+      document.querySelectorAll("[data-filter-group]").forEach(function (group) {
+        var table = document.getElementById(group.getAttribute("data-filter-group"));
+        var buttons = group.querySelectorAll("[data-filter]");
+        var count = group.querySelector(".filter-count");
+        buttons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            buttons.forEach(function (item) { item.setAttribute("aria-pressed", item === button ? "true" : "false"); });
+            var filter = button.getAttribute("data-filter");
+            var visible = 0;
+            table.querySelectorAll("tbody tr").forEach(function (row) {
+              var types = (row.getAttribute("data-tipo") || "").split(/\s+/);
+              var show = filter === "todas" || types.indexOf(filter) !== -1;
+              row.hidden = !show;
+              if (show) visible += 1;
+            });
+            count.textContent = visible + (visible === 1 ? " indicador" : " indicadores");
+          });
+        });
+      });
+
+      var printButton = document.getElementById("btn-print");
+      if (printButton) printButton.addEventListener("click", function () { window.print(); });
+    }());
+  </script>
+</body>
+</html>
