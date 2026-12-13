@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Diagnóstico de 4 problemas del Área 1 (ODS 4) · Convocatoria UTMACH–UNEMI</title> 
+  <title>Identificación y priorización de problemas educativos · Convocatoria UTMACH–UNEMI</title> 
   <meta name="description" content="Notas de trabajo del 13 de diciembre de 2026 para que el grupo UTMACH–UNEMI compare cuatro frentes del Área 1 (ODS 4) frente a la rúbrica de la convocatoria conjunta I+D+i.">
   <meta name="theme-color" content="#102e36">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect fill='%23102e36' width='32' height='32'/%3E%3Crect fill='%23f4f0e6' x='6' y='8' width='4' height='16'/%3E%3Crect fill='%23f4f0e6' x='14' y='12' width='4' height='12'/%3E%3Crect fill='%23f4f0e6' x='22' y='6' width='4' height='18'/%3E%3C/svg%3E">
@@ -338,29 +338,61 @@
       * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
     }
   </style>
-</head>
+<style>
+.mesa{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:14px;margin:18px 0}
+.mesa article,#acta{background:#f2f7f8;color:#183548;border:1px solid #c3dade;border-radius:12px;padding:19px;break-inside:avoid}
+.mesa h3{margin:0 0 8px;font-size:1.13rem;line-height:1.35}
+.mesa p{margin:5px 0 10px}
+#acta{scroll-margin-top:160px;margin:24px 0}
+#acta summary{font-weight:bold;cursor:pointer}
+#acta textarea{box-sizing:border-box;display:block;width:100%;font:inherit;padding:8px;border:1px solid #749399;border-radius:6px}
+#acta button,.mesa button{background:#075965;color:white;font:inherit;padding:7px 14px;border:0;border-radius:6px;cursor:pointer}
+@media print{.mesa button,#acta button{display:none}#acta{break-inside:auto}}
+</style><style>
+:root{--paper:#f5f7f8;--surface:white;--ink:#142e40;--muted:#465869;--line:#d6e0e5;--line-strong:#bbcad1}
+.site-header{background:linear-gradient(115deg,#102f43,#074950);border-top:5px solid #55c9b3}
+.nav{background:#fff}.nav-anchor,.tablist button{padding:.92rem .6rem;font-size:.88rem}
+#tab-taller{color:#07564f;background:#d9f6ed}
+.mesa{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.mesa article,.sheet{background:white;box-shadow:var(--shadow);border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2vw,26px);min-width:0}
+.mesa article{display:flex;flex-direction:column;border-top:4px solid #0c847b}
+.mesa article:nth-child(2){border-top-color:#b77921}.mesa article:nth-child(3){border-top-color:#486eab}.mesa article:nth-child(4){border-top-color:#795989}
+.mesa article h3{margin-top:0}.mesa article p:last-of-type{color:var(--muted);margin-bottom:20px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:auto}
+.actions button,#taller button{font:600 .92rem var(--sans);padding:11px 15px;background:#095960;color:white;border:1px solid #095960;border-radius:7px;cursor:pointer}
+.actions .alt,#taller .alt{background:white;color:#095960}
+.actions button:hover,#taller button:hover{background:#12374b;color:white}
+.sheet{margin:18px 0}.sheet h3{margin:0 0 10px}
+#taller label{font-size:.94rem;font-weight:600;display:block}
+#taller textarea,#taller select,#taller input{display:block;width:100%;min-width:0;background:#f7fafb;color:#142e40;font:400 1rem/1.4 var(--sans);padding:10px;border:1px solid #adbec7;border-radius:6px;margin:6px 0;resize:vertical}
+#taller table{min-width:730px;width:100%}#taller th,#taller td{white-space:normal;overflow-wrap:anywhere;padding:10px}
+#taller td select{min-width:86px}#taller tbody th{max-width:220px}
+#status{font-size:.9rem;color:#195854}
+@media(max-width:740px){.mesa{grid-template-columns:1fr}.nav-links{display:none}.header-row{flex-wrap:wrap}.tablist{overflow:auto}.sheet{padding:14px}}
+@media print{.actions,#taller{display:none!important}.mesa article{break-inside:avoid}.site-header{background:white}}
+</style></head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <header class="site-header">
     <div class="wrap header-row">
       <div>
-        <p class="eyebrow">Notas vivas</p>
-        <h1>Diagnóstico de 4 problemas del Área 1 (ODS 4)</h1>
+        <p class="eyebrow">Mesa de trabajo · UTMACH y UNEMI</p>
+        <h1>Identificación y priorización de problemas educativos</h1>
         <p class="deck">
   Convocatoria conjunta UTMACH–UNEMI de proyectos de I+D+i
   en el marco de las tecnologías y la inteligencia artificial
   para el desarrollo sostenible.
   <br>
-  <strong>Área 1. Educación de calidad y formación humana.</strong>
+  <strong>Área 1 · Educación de calidad y formación humana · ODS 4</strong>
   <br>
   Convenio Específico UTMACH Nro. 2025-ESPECÍFICO-18.
 </p>
         <ul class="chips">
           <li class="chip">Actualización: <time datetime="2026-12-13"><strong>13 de diciembre de 2026</strong></time></li>
           <li class="chip">Estado: <strong>En revisión por el grupo de investigación UTMACH–UNEMI</strong></li>
-          <li class="chip chip-alert">Cierre: <time datetime="2026-12-31"><strong>31 de diciembre de 2026</strong></time> — faltan 18 días</li>
+          <li class="chip chip-alert">Cierre estimado: <time datetime="2026-12-31"><strong>31 de diciembre de 2026</strong></time></li>
         </ul>
-        <p class="for-whom">Nota para su revisión del grupo de Investigación UTMACH - UNEMI.</p>
+        <p class="for-whom">Universidad Técnica de Machala · Universidad Estatal de Milagro</p>
       </div>
       <button type="button" class="print-btn" id="btn-print">Imprimir para la reunión</button>
     </div>
@@ -368,7 +400,7 @@
   <nav class="nav" aria-label="Secciones">
     <div class="wrap nav-bar">
       <div class="tablist" role="tablist" aria-label="Vistas del diagnóstico">
-        <button type="button" role="tab" id="tab-comparar" data-tab="comparar" aria-controls="comparar" aria-selected="true" tabindex="0">Comparar</button>
+        <button type="button" role="tab" id="tab-comparar" data-tab="comparar" aria-controls="comparar" aria-selected="true" tabindex="0">Inicio</button><button role="tab" type="button" id="tab-taller" data-tab="taller" aria-controls="taller" aria-selected="false" tabindex="-1">Fichas y acuerdos</button>
         <button type="button" role="tab" id="tab-frente-1" data-tab="frente-1" aria-controls="frente-1" aria-selected="false" tabindex="-1">1 · Deserción</button>
         <button type="button" role="tab" id="tab-frente-2" data-tab="frente-2" aria-controls="frente-2" aria-selected="false" tabindex="-1">2 · Inclusión</button>
         <button type="button" role="tab" id="tab-frente-3" data-tab="frente-3" aria-controls="frente-3" aria-selected="false" tabindex="-1">3 · Personalización</button>
@@ -380,12 +412,16 @@
       </div>
     </div>
   </nav>
-  <p class="print-only wrap">Impresión de las notas vivas del 13 de diciembre de 2026. Incluye la vista comparativa, los cuatro frentes, los criterios de decisión y las fuentes pendientes. Los días restantes (18) están contados a esa fecha.</p>
+  <p class="print-only wrap">Impresión del documento del 13 de diciembre de 2026. Incluye la vista comparativa, los cuatro frentes, los criterios de decisión y las fuentes pendientes.</p>
   <main id="contenido" class="wrap">
 
     <section class="tab-panel is-active" id="comparar" data-panel="comparar" role="tabpanel" aria-labelledby="tab-comparar">
-      <h2><span class="kicker">Vista comparativa</span>Cuatro frentes, una rúbrica, una elección</h2>
-      <p class="lede">El grupo tiene que elegir un frente del Área 1 antes del cierre. Esta vista pone lado a lado la evidencia ya reunida, la rúbrica de pares externos y los productos mínimos. La valoración cualitativa es una hipótesis de trabajo para calibrar en la reunión: no suma puntos y no anticipa el mínimo de 80/100.</p>
+      <h2><span class="kicker">Vista comparativa</span>¿Qué problema educativo podemos documentar en ambas universidades?</h2>
+      <p class="lede">Antes de leer las opciones, compartamos una dificultad observada en cada universidad. ¿A quién afecta, dónde ocurre y qué evidencia tenemos? Podemos incorporar otros problemas del Área 1.</p>
+<p><strong>Acuerdo esperado.</strong> Seleccionar una pregunta provisional, definir un indicador comparable y asignar a cada universidad la verificación de una fuente. La formulación del proyecto vendrá después.</p>
+<div class="mesa"><article><h3>01 · Permanencia</h3><p><strong>¿En qué momento del primer año dejan de matricularse los estudiantes y qué señales se observan antes?</strong></p><p>Comparar cohortes de ingreso y rematrícula con el mismo período de seguimiento. Distinguir interrupción, traslado y abandono.</p><div class="actions"><button onclick="document.getElementById('tab-frente-1').click();document.getElementById('frente-1').scrollIntoView()">Revisar evidencia</button><button class="alt" onclick="abrir(0)">Completar ficha</button></div></article><article><h3>02 · Inclusión</h3><p><strong>¿Qué barreras encuentran los estudiantes al acceder a materiales y evaluaciones digitales?</strong></p><p>Revisar una muestra de aulas virtuales y contrastar las barreras con experiencias estudiantiles y solicitudes de apoyo.</p><div class="actions"><button onclick="document.getElementById('tab-frente-2').click();document.getElementById('frente-2').scrollIntoView()">Revisar evidencia</button><button class="alt" onclick="abrir(1)">Completar ficha</button></div></article><article><h3>03 · Evaluación formativa</h3><p><strong>¿Reciben los estudiantes comentarios a tiempo para mejorar su siguiente entrega?</strong></p><p>Medir el tiempo entre entrega y devolución, y la proporción de tareas con comentarios específicos antes de la siguiente actividad.</p><div class="actions"><button onclick="document.getElementById('tab-frente-3').click();document.getElementById('frente-3').scrollIntoView()">Revisar evidencia</button><button class="alt" onclick="abrir(2)">Completar ficha</button></div></article><article><h3>04 · Uso crítico de IA</h3><p><strong>¿Cómo comprueban los estudiantes la validez de las referencias sugeridas por IA?</strong></p><p>Aplicar una tarea común y medir qué proporción identifica referencias inexistentes o que no respaldan la afirmación.</p><div class="actions"><button onclick="document.getElementById('tab-frente-4').click();document.getElementById('frente-4').scrollIntoView()">Revisar evidencia</button><button class="alt" onclick="abrir(3)">Completar ficha</button></div></article></div><div class="actions"><button onclick="nuevo()">+ Proponer otro problema</button><button class="alt" onclick="abrir()">Comparar y registrar acuerdos</button></div>
+<p>Las cuatro preguntas son hipótesis de trabajo. Las cifras de contexto requieren verificación local. La valoración cualitativa posterior sirve para discutir la viabilidad y no equivale al puntaje de los pares.</p>
+<p><small>Fuente del encuadre y los requisitos · Convocatoria conjunta UTMACH–UNEMI, numerales 5 a 11. El cronograma es estimado y el presupuesto depende de la disponibilidad institucional.</small></p>
 
       <div class="grid-facts">
         <div class="fact"><span>Área</span><strong>1. Educación de calidad y formación humana · ODS 4</strong></div>
@@ -400,15 +436,15 @@
         <p class="label">Cómo usar esta página en la reunión</p>
         <ol class="steps">
           <li>Leer las cuatro tarjetas y la hipótesis frente a la rúbrica, sin convertirla en puntaje.</li>
-          <li>Abrir el frente a stress-test y filtrar la tabla: lo marcado «Prensa · verificar» no entra en la propuesta hasta abrir la fuente primaria.</li>
+          <li>Examinar la hipótesis seleccionada y filtrar la tabla: lo marcado «Prensa · verificar» no entra en la propuesta hasta abrir la fuente primaria.</li>
           <li>Leer los gráficos solo dentro de la serie que cada figura declara. La serie Senescyt y la serie CES van aparte.</li>
           <li>Cerrar con los <a href="#criterios">criterios de decisión</a> y las <a href="#pendientes">fuentes pendientes</a>.</li>
         </ol>
       </div>
 
       <div class="callout caution">
-        <p class="label">Reglas de lectura (obligatorias)</p>
-        <p>Solo constan cifras leídas en la fuente indicada. Las etiquetas son: Oficial (entidad pública o multilateral), Institucional (rendición de cuentas UTMACH o UNEMI), Académico, Prensa (hay que verificar el original antes de citar) y Cálculo propio (aritmética sobre cifras verificadas, con fórmula).</p>
+        <p class="label">Cómo interpretar la evidencia</p>
+        <p>Antes de citar una cifra, contrastarla con la fuente original y registrar página, período y población. Las etiquetas son: Oficial (entidad pública o multilateral), Institucional (rendición de cuentas UTMACH o UNEMI), Académico, Prensa (hay que verificar el original antes de citar) y Cálculo propio (aritmética sobre cifras verificadas, con fórmula).</p>
         <p>La deserción de primer año de Senescyt en 2023 (corte SIIES 28/09/2021, serie 2015–2019, provisional) y la del CES en 2025 (cortes SIIES 2024 y 2025, serie 2015–2023) traen valores distintos para los mismos años por reprocesamiento de bases. Se reportan por separado. El Censo 2022 (dificultad funcional «mucha o total») y los registros de matrícula con discapacidad no son la misma definición: la comparación es indicativa, no una tasa de cobertura. La permanencia UTMACH (iniciaron en t−1 frente a matriculados en t) no equivale a la retención oficial del SIIES.</p>
       </div>
 
@@ -425,7 +461,7 @@
           <h4>Frente 2 · Inclusión y NEE</h4>
           <p class="num">0,64 %</p>
           <p>Peso de la matrícula con discapacidad en las UEP en 2023 (5.364 de 841.403). UTMACH registra el mismo 0,64 % en 2025 (104 de 16.295). En grado UNEMI, 1,39 % y 1,48 % en los dos semestres de 2025. En los grupos de 15 a 29 años el Censo 2022 está alrededor del 3 %; la tabla también lista 30-34 años en 3,0 %.</p>
-          <p>Cautela: definiciones distintas. Es señal de subrepresentación, no tasa de cobertura.</p>
+          <p>Cautela: definiciones distintas. Estas cifras por sí solas no demuestran subrepresentación.</p>
           <a class="more" href="#frente-2">Abrir el frente 2</a>
         </article>
         <article class="card">
@@ -438,7 +474,7 @@
         <article class="card">
           <h4>Frente 4 · Competencias e IA</h4>
           <p class="num">2,1 %</p>
-          <p>Analfabetismo digital nacional de 15 a 49 años en julio de 2025 (11,5 % en 2016). El problema documentado ya no es «falta de acceso» en general: se desplaza a competencias docentes, gobernanza del uso de IA y brechas rurales y de ingreso (computadora en hogares rurales: 16,2 %).</p>
+          <p>Analfabetismo digital nacional de 15 a 49 años en julio de 2025 (11,5 % en 2016). Este indicador no mide competencias en IA. Conviene investigar las prácticas docentes y considerar las brechas de acceso (computadora en hogares rurales: 16,2 %).</p>
           <p>Cautela: no hay estadística oficial nacional de competencias de IA. Las cifras de docentes ecuatorianos provienen de muestras no censales.</p>
           <a class="more" href="#frente-4">Abrir el frente 4</a>
         </article>
@@ -599,8 +635,22 @@
       </div>
     </section>
 
-    <section class="tab-panel" id="frente-1" data-panel="frente-1" role="tabpanel" aria-labelledby="tab-frente-1">
-      <h2><span class="kicker">Frente 1</span>Deserción, rezago y bajo rendimiento no detectados a tiempo</h2>
+    <section class="tab-panel" id="taller" data-panel="taller" role="tabpanel" aria-labelledby="tab-taller">
+<h2><span class="kicker">Mesa de trabajo · Área 1</span>De la evidencia al acuerdo</h2>
+<p>Designen a una persona para registrar los aportes del grupo. Pueden añadir alternativas o dejar cualquier pregunta pendiente. Eviten datos personales de estudiantes.</p>
+<div class="actions"><button onclick="nuevo()">+ Otro problema</button><button class="alt" onclick="ir('matriz')">Ir a priorización</button><button class="alt" onclick="ir('acuerdo')">Ir al acuerdo</button></div>
+<p id="status" role="status"></p>
+<div class="sheet"><h3>01 · Ficha de investigación</h3><label>Problema en discusión<select id="pick"></select></label>
+<div class="mesa" id="fields"></div></div>
+<div class="sheet" id="matriz"><h3>02 · Priorización del equipo</h3>
+<p>Valoren cada criterio por consenso. Usen 1 para respaldo débil, 2 para parcial y 3 para sólido. Dejen en blanco lo desconocido. La suma de los cuatro criterios tiene un máximo de 12 y solo se muestra con la fila completa. Esta escala interna es independiente de la evaluación oficial sobre 100.</p>
+<div style="overflow:auto"><table><thead><tr><th>Problema</th><th>Evidencia en ambas universidades</th><th>Relevancia social e inclusión</th><th>Viabilidad y acceso a datos</th><th>Aporte de tecnología e IA</th><th>Total</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="sheet" id="acuerdo"><h3>03 · Acuerdos y próximos pasos</h3>
+<label>Problema que se validará primero<select id="chosen"></select></label><div class="mesa" id="notes"></div>
+<div class="actions"><button id="save">Descargar acta completa (.txt)</button><button class="alt" onclick="ir('taller')">Volver a las fichas</button></div>
+<p><small>El acta incluye todas las fichas, la matriz y los acuerdos. Descárguenla antes de cerrar la sesión. Los aportes no se envían a un servidor ni se sincronizan entre participantes.</small></p></div>
+</section><section class="tab-panel" id="frente-1" data-panel="frente-1" role="tabpanel" aria-labelledby="tab-frente-1">
+      <h2><span class="kicker">Frente 1</span>¿En qué momento del primer año dejan de matricularse los estudiantes y qué señales se observan antes?</h2>
       <p class="lede">Educación superior. La deserción de primer año en las universidades y escuelas politécnicas se mantiene alrededor del 21 % en la serie del CES, con la excepción de 2020. UTMACH y UNEMI ya muestran fricción propia: permanencia interna y Curso de Nivelación. Esa fricción no es la tasa nacional.</p>
       <nav class="subnav" aria-label="Dentro del frente 1">
         <a href="#f1-indicadores">Indicadores</a>
@@ -609,7 +659,7 @@
         <a href="#f1-internos">Datos internos</a>
       </nav>
 
-      <h3 id="f1-indicadores">Indicadores verificados</h3>
+      <h3 id="f1-indicadores">Indicadores recopilados</h3>
       <div class="filters" data-filter-group="tabla-f1">
         <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
         <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
@@ -965,7 +1015,7 @@
 
       <h3 id="f1-analisis">Análisis</h3>
       <div class="prose">
-        <h4>Causas y efectos documentados</h4>
+        <h4>Factores asociados y posibles consecuencias</h4>
         <p>Causas que hoy solo están en prensa, y por eso no se citan en firme: elección inadecuada de carrera y falta de orientación vocacional; factores económicos, familiares y de movilidad humana (Ecuavisa, F1-07); migración e inicio temprano de la vida laboral en universidades públicas (Teleamazonas, F1-08); bajo nivel en Matemáticas, Lenguaje, Física y Química, embarazos, migración y necesidad de trabajar en la nivelación UNEMI (Expreso, F1-15).</p>
         <p>Causa en fuente académica, acotada a un caso: en la carrera de Economía de la UTMACH, responsabilidades domésticas y factores sociales y económicos en mujeres jóvenes (F1-17). El 62,07 % de mujeres en esa encuesta de quienes abandonaron no se lee como la tasa nacional. La tasa nacional de 2019 es otra serie: hombres 21,28 % y mujeres 16,02 % (F1-03).</p>
         <p>Efecto que el diagnóstico formula, sin una cifra nueva: la brecha entre ingresantes y continuantes reduce el rendimiento de la inversión pública y afecta indicadores de calidad de retención y permanencia. En UTMACH el propio informe reconoce «niveles de deserción o no permanencia». La brecha absoluta más grande de la serie interna es 1.078 estudiantes en 2023-24 (F1-10).</p>
@@ -975,7 +1025,7 @@
         <p>En la serie Senescyt 2019, la deserción de primer año es más alta en discapacidad intelectual (35,8 %) y psicosocial (28,9 %), en universidades particulares (27,9 % y 29,6 %) y en autoidentificación indígena (20,5 %). La cifra de universidades públicas es 13,8 %. Las cifras por discapacidad son provisionales y de grupos pequeños. El segundo periodo de 2022 dejó 66.221 postulantes sin cupo (F1-16): es presión de acceso, no deserción.</p>
         <p>UNEMI concentra otra fricción de ingreso: 22.017 matrículas de nivelación frente a 20.445 estudiantes por cédula en 2025 (F1-13). El «40 %» de reprobación de 2022 sigue en prensa.</p>
       </div>
-      <h3 id="f1-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <div class="actions"><button onclick="abrir(0)">Registrar hallazgos del frente 1</button></div><h3 id="f1-internos">Datos internos para validar la hipótesis</h3>
       <ul class="checklist">
         <li>Retención oficial SIIES a primer semestre, primer año y segundo año por carrera, modalidad y cohorte (2019–2026), en UTMACH y UNEMI.</li>
         <li>Historial académico (notas, asistencia, reprobaciones), uso de aula virtual, becas, procedencia (cantón, rural/urbano), nivel socioeconómico y trabajo, por cohorte.</li>
@@ -985,7 +1035,7 @@
     </section>
 
     <section class="tab-panel" id="frente-2" data-panel="frente-2" role="tabpanel" aria-labelledby="tab-frente-2">
-      <h2><span class="kicker">Frente 2</span>Brechas de inclusión educativa y accesibilidad pedagógica</h2>
+      <h2><span class="kicker">Frente 2</span>¿Qué barreras encuentran los estudiantes al acceder a materiales y evaluaciones digitales?</h2>
       <p class="lede">Discapacidad y necesidades educativas especiales. La matrícula universitaria con discapacidad pesa 0,64 % en el sistema en 2023, y lo mismo en UTMACH en 2025. En los grupos de 15 a 29 años el Censo registra alrededor del 3 % con dificultad funcional. Las dos mediciones no se restan.</p>
       <nav class="subnav" aria-label="Dentro del frente 2">
         <a href="#f2-indicadores">Indicadores</a>
@@ -993,7 +1043,7 @@
         <a href="#f2-analisis">Análisis</a>
         <a href="#f2-internos">Datos internos</a>
       </nav>
-      <h3 id="f2-indicadores">Indicadores verificados</h3>
+      <h3 id="f2-indicadores">Indicadores recopilados</h3>
       <div class="filters" data-filter-group="tabla-f2">
         <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
         <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
@@ -1257,7 +1307,7 @@
 
       <h3 id="f2-analisis">Análisis</h3>
       <div class="prose">
-        <h4>Causas y efectos documentados</h4>
+        <h4>Factores asociados y posibles consecuencias</h4>
         <p>El expediente no cierra una cadena causal de la subrepresentación. Documenta la magnitud en el censo, la composición de la matrícula universitaria y una deserción diferencial. En 2019, dentro de la serie Senescyt, la deserción de primer año fue 35,8 % en discapacidad intelectual y 28,9 % en psicosocial, frente a 18,4 % sin discapacidad (F1-06, cifras provisionales, grupos pequeños). El efecto observable es de acceso y permanencia desigual, no una tasa de cobertura.</p>
         <p>En el sistema escolar, el Ministerio de Educación reporta 50.676 estudiantes con discapacidad atendidos (nota del 15 de julio de 2025). Esa cifra no se suma a las 5.364 de la matrícula universitaria de 2023.</p>
         <p>UTMACH reporta 104 estudiantes con discapacidad y, en otra tabla, 202 beneficiarios de adaptaciones para personas con necesidades especiales. Las dos cifras conviven en la rendición de cuentas 2025 y el diagnóstico no explica la diferencia. UNEMI ya impartió, el 23 de mayo de 2025, un curso de formación pedagógica inclusiva orientado a NEE.</p>
@@ -1266,7 +1316,7 @@
         <h4>Grupos prioritarios</h4>
         <p>El frente está definido sobre discapacidad y NEE. Dentro de la población con dificultad funcional, el 53,6 % son mujeres. El diagnóstico publica El Oro (7,4 %) y Guayas (6,6 %) junto al máximo provincial, Cañar (10,6 %), y al mínimo, Galápagos (4,2 %). Esos porcentajes son de dificultad funcional en la población de 5 años y más, no de matrícula universitaria.</p>
       </div>
-      <h3 id="f2-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <div class="actions"><button onclick="abrir(1)">Registrar hallazgos del frente 2</button></div><h3 id="f2-internos">Datos internos para validar la hipótesis</h3>
       <ul class="checklist">
         <li>Estudiantes con discapacidad o NEE por carrera, tipo, grado y modalidad; retención y titulación de esos estudiantes.</li>
         <li>Adaptaciones curriculares aplicadas, tiempos de respuesta, recursos de accesibilidad disponibles (lectores de pantalla, subtitulado, lengua de señas) y satisfacción.</li>
@@ -1275,7 +1325,7 @@
     </section>
 
     <section class="tab-panel" id="frente-3" data-panel="frente-3" role="tabpanel" aria-labelledby="tab-frente-3">
-      <h2><span class="kicker">Frente 3</span>Baja personalización del aprendizaje y sobrecarga en la evaluación formativa</h2>
+      <h2><span class="kicker">Frente 3</span>¿Reciben los estudiantes comentarios a tiempo para mejorar su siguiente entrega?</h2>
       <p class="lede">No existe una estadística oficial directa sobre la carga de evaluación formativa. Este frente usa proxies: competencias docentes de personalización y evaluación, relación estudiantes/docente, modalidad en línea y reprobación reportada por prensa. Es el frente con la base estadística más indirecta.</p>
       <nav class="subnav" aria-label="Dentro del frente 3">
         <a href="#f3-indicadores">Indicadores</a>
@@ -1283,7 +1333,7 @@
         <a href="#f3-analisis">Análisis</a>
         <a href="#f3-internos">Datos internos</a>
       </nav>
-      <h3 id="f3-indicadores">Indicadores verificados</h3>
+      <h3 id="f3-indicadores">Indicadores recopilados</h3>
       <div class="filters" data-filter-group="tabla-f3">
         <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
         <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
@@ -1483,7 +1533,7 @@
 
       <h3 id="f3-analisis">Análisis</h3>
       <div class="prose">
-        <h4>Causas y efectos documentados</h4>
+        <h4>Factores asociados y posibles consecuencias</h4>
         <p>Lo que está medido con fuente multilateral es la competencia docente autodeclarada: 49 % en nivel básico de personalización y 51 % en evaluación; en pedagogía, 35 % alcanza el nivel básico. Lo que está medido en UNEMI es la escala: 62,1 % y 60,6 % de la matrícula de grado en línea, y una razón bruta de 171,8 y 169,7 estudiantes por docente en nivelación. Lo que falta es el eslabón directo: horas de calificación, tiempos de retroalimentación y reprobación por asignatura.</p>
         <p>La prensa atribuye al 40 % de reprobación de la nivelación UNEMI en 2022 el bajo nivel en Matemáticas, Lenguaje, Física y Química, más factores sociales y económicos (F3-07). Ser Estudiante, también en prensa, describe que al terminar la EGB 5 de cada 10 no alcanzan el mínimo en Lengua y 4 de cada 10 en Matemática, y que en bachillerato son 8 de cada 10 y 7 de cada 10 (F3-08, 36.078 estudiantes evaluados). Es contexto de aprendizaje previo, del sistema escolar, y queda pendiente el PDF de Ineval.</p>
         <h4>Pertinencia del componente de IA</h4>
@@ -1491,7 +1541,7 @@
         <h4>Grupos prioritarios</h4>
         <p>Las fuentes de este frente no desagregan personalización, modalidad en línea ni competencia docente por discapacidad, pueblo o ruralidad. La atención a grupos prioritarios, si el grupo elige este frente, hay que construirla con datos internos o articulándola a los frentes 1, 2 o 4, donde esa desagregación sí existe. El 40 % de prensa menciona factores sociales y económicos sin cuantificarlos por grupo.</p>
       </div>
-      <h3 id="f3-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <div class="actions"><button onclick="abrir(2)">Registrar hallazgos del frente 3</button></div><h3 id="f3-internos">Datos internos para validar la hipótesis</h3>
       <ul class="checklist">
         <li>Tasa de reprobación por asignatura, periodo y modalidad; asignaturas de alta reprobación (lista corta de 5 a 10).</li>
         <li>Tamaño real de paralelos; horas docentes dedicadas a calificar y retroalimentar; tiempos de retroalimentación.</li>
@@ -1501,7 +1551,7 @@
     </section>
 
     <section class="tab-panel" id="frente-4" data-panel="frente-4" role="tabpanel" aria-labelledby="tab-frente-4">
-      <h2><span class="kicker">Frente 4</span>Brecha de competencias digitales, pensamiento crítico y uso ético de IA</h2>
+      <h2><span class="kicker">Frente 4</span>¿Cómo comprueban los estudiantes la validez de las referencias sugeridas por IA?</h2>
       <p class="lede">El acceso básico mejoró: el analfabetismo digital nacional bajó de 11,5 % en 2016 a 2,1 % en julio de 2025. Formular el problema solo como falta de acceso queda débil. Lo documentado se desplaza a la competencia pedagógica docente, a la gobernanza del uso de IA y a brechas que sí persisten: territorio e ingreso.</p>
       <nav class="subnav" aria-label="Dentro del frente 4">
         <a href="#f4-indicadores">Indicadores</a>
@@ -1509,7 +1559,7 @@
         <a href="#f4-analisis">Análisis</a>
         <a href="#f4-internos">Datos internos</a>
       </nav>
-      <h3 id="f4-indicadores">Indicadores verificados</h3>
+      <h3 id="f4-indicadores">Indicadores recopilados</h3>
       <div class="filters" data-filter-group="tabla-f4">
         <button type="button" data-filter="todas" aria-pressed="true">Todas</button>
         <button type="button" data-filter="oficial" aria-pressed="false">Oficial</button>
@@ -1752,7 +1802,7 @@
 
       <h3 id="f4-analisis">Análisis</h3>
       <div class="prose">
-        <h4>Causas y efectos documentados</h4>
+        <h4>Factores asociados y posibles consecuencias</h4>
         <p>El hallazgo central del diagnóstico es un desplazamiento. El analfabetismo digital de 15 a 49 años pasó de 11,5 % (2016) a 2,1 % (julio 2025) a escala nacional, y de 22,0 % a 5,6 % en el área rural. Al mismo tiempo, solo el 16,2 % de los hogares rurales tiene computadora y el 11,6 % del quintil 1; el acceso a internet indígena es 46,1 %, frente a 84,3 % en el quintil 5. El efecto de tratar «la brecha digital» como falta general de acceso sería perder esas dos capas: la competencia y la desigualdad que permanece.</p>
         <p>En docentes, el nivel básico es 35 % en pedagogía, 40 % en ciudadanía digital y 51 % en desarrollo profesional, con la advertencia del BID sobre los cursos masivos. Dentro de ciudadanía digital, el uso seguro es el subindicador más bajo de los cuatro citados (41 %). En la región, la adopción de IA en educación superior es amplia (87 % en al menos un área; 74 % en enseñanza) y la estrategia formal es minoritaria (26 %). Uno de cada dos estudiantes, en ese estudio, se siente confundido sobre el uso adecuado. En 2023, a escala mundial, menos del 10 % de más de 450 escuelas y universidades tenía directrices formales: es otro estudio.</p>
         <h4>Pertinencia del componente de IA</h4>
@@ -1760,7 +1810,7 @@
         <h4>Grupos prioritarios</h4>
         <p>ENEMDU julio 2025 documenta rural, quintil 1, indígena y población sin instrucción. El abandono escolar de F4-10 (72.644 abandonos, 1,75 % sobre 4.106.819 matriculados, 83,5 % en instituciones fiscales, 2023-2024) es contexto de prensa del sistema escolar, no una tasa universitaria y no un gráfico de esta página. No reemplaza la evidencia de discapacidad del frente 2.</p>
       </div>
-      <h3 id="f4-internos">Datos internos por solicitar si el grupo elige este frente</h3>
+      <div class="actions"><button onclick="abrir(3)">Registrar hallazgos del frente 4</button></div><h3 id="f4-internos">Datos internos para validar la hipótesis</h3>
       <ul class="checklist">
         <li>Diagnóstico de competencias digitales docentes (marco DigCompEdu o UNESCO ICT-CFT) en ambas universidades y en las instituciones fiscales aliadas de El Oro y Guayas.</li>
         <li>Uso real de IA por estudiantes y docentes, políticas institucionales de IA vigentes, casos de integridad académica.</li>
@@ -1772,12 +1822,12 @@
       <h2><span class="kicker">Sección fija</span>Criterios de decisión del grupo</h2>
       <p class="lede">Preguntas para cerrar la reunión. Están armadas con la rúbrica, los productos mínimos y los huecos que el diagnóstico ya marca. No eligen el frente por el grupo.</p>
       <ol class="checklist">
-        <li><strong>Evidencia citable antes del 31 de diciembre.</strong> ¿El problema del frente se sostiene con filas oficiales o institucionales, sin las filas de prensa? Si la respuesta depende de Ecuavisa, Teleamazonas, Expreso, El Universo, La Hora o Lupa Media, esa verificación entra en los 18 días.</li>
+        <li><strong>Evidencia citable antes del 31 de diciembre.</strong> ¿El problema del frente se sostiene con filas oficiales o institucionales, sin las filas de prensa? Si la respuesta depende de Ecuavisa, Teleamazonas, Expreso, El Universo, La Hora o Lupa Media, se debe consultar primero la fuente primaria.</li>
         <li><strong>Series que se citan por separado.</strong> ¿La redacción distingue Senescyt (corte 28/09/2021) de CES (cortes 2024 y 2025), la permanencia interna UTMACH de la retención SIIES, y el Censo de los registros de discapacidad?</li>
         <li><strong>La IA como medio.</strong> El objetivo 3.1 y el Área 1 piden tecnologías e inteligencia artificial aplicadas al problema. ¿El componente necesita datos que todavía no están liberados (frentes 1 y 3) o puede arrancar con evidencia pública y una línea base por construir (frentes 2 y 4)?</li>
         <li><strong>Diez puntos de grupos prioritarios.</strong> ¿Hay una desagregación ya escrita (sexo, autoidentificación, discapacidad, rural, quintil, indígena) o habría que pedirla? El frente 3 es el que hoy no la tiene en las fuentes reunidas.</li>
         <li><strong>El dato interno de esta semana.</strong> Cada frente trae su lista. Pedirla ahora cambia el diseño; pedirla después del cierre la deja fuera de la postulación.</li>
-        <li><strong>Productos en 24–36 meses y hasta USD 100.000,00 referenciales.</strong> Dos artículos de cuartil 3 con doble filiación, un evento, un producto de vinculación, dos titulaciones, un registro en proceso y un producto adicional. Las becas, los salarios permanentes, las obras, el alquiler y los materiales de oficina no se financian.</li>
+        <li><strong>Productos en 24–36 meses y hasta USD 100.000,00 referenciales.</strong> Dos artículos publicados o aceptados en revistas Q3 o superior (SJR/JCR), con filiación de ambas universidades y mención del convenio, un evento, un producto de vinculación, una titulación de grado y otra de posgrado, evidencia de un producto susceptible de registro de propiedad intelectual o de una patente en proceso y un producto adicional. Las becas, los salarios permanentes, las obras, el alquiler y los materiales de oficina no se financian.</li>
         <li><strong>Equipo mínimo, todavía sin nombres en este documento.</strong> Dos directores a tiempo completo, uno por universidad, con al menos un año de experiencia en proyectos y al día con compromisos previos. Dos codirectores a tiempo completo. Investigadores asociados: «obligatorio en hasta máximo 3 por cada institución». Estudiantes de grado y de posgrado: «obligatorio en hasta máximo 2 por cada institución». Un docente solo puede presentar una propuesta como investigador principal. Cada integrante evidencia al menos un producto.</li>
         <li><strong>Ética y protección de datos.</strong> Las bases piden tramitar avales de ética cuando el proyecto lo requiera. Los frentes 1 y 3 lo dejan escrito como condición para usar datos estudiantiles.</li>
         <li><strong>Vecindad con lo que UNEMI ya ejecuta.</strong> Hay un curso de formación inclusiva (23/05/2025), un proyecto de IA en enseñanza al 87,04 % y uno de competencias digitales al 80 %. Si el frente elegido se les parece, la propuesta tiene que decir en qué se diferencia.</li>
@@ -1837,7 +1887,7 @@
   </main>
   <footer class="site">
     <div class="wrap">
-      <p>Notas de trabajo del 13 de diciembre de 2026. Los 18 días hasta el cierre se cuentan a esa fecha; si la página se revisa después, hay que actualizar el recordatorio. Cifras limitadas al diagnóstico de fuentes y a las bases versión 1.0 de la convocatoria conjunta. Elaborado como apoyo de PAIDEIA para Jorge Luis Armijos Carrión, Director UTMACH, y el grupo UTMACH–UNEMI.</p>
+      <p>Notas de trabajo del 13 de diciembre de 2026. Cifras limitadas al diagnóstico de fuentes y a las bases versión 1.0 de la convocatoria conjunta. Elaborado como apoyo de PAIDEIA para Jorge Luis Armijos Carrión, Director UTMACH, y el grupo UTMACH–UNEMI.</p>
     </div>
   </footer>
   <script>
@@ -1917,5 +1967,41 @@
       if (printButton) printButton.addEventListener("click", function () { window.print(); });
     }());
   </script>
-</body>
-</html>
+<script>
+const el=id=>document.getElementById(id), key='area1-utmach-unemi-2026-v3';
+const labels=['Nombre breve','Pregunta provisional','Población, modalidad, territorio y período','Antecedentes científicos y fuentes','UTMACH · evidencia, fecha y fuente','UNEMI · evidencia, fecha y fuente','Posibles causas por comprobar','Consecuencias observadas o previstas','Brecha de investigación','Indicador común, denominador y período','Aporte de la tecnología y la IA, riesgos y supervisión','Beneficiarios, impacto esperado y relación con el ODS 4'];
+const notes=['Fecha de la reunión','Razones de la decisión y desacuerdos','UTMACH · responsable y tarea','UNEMI · responsable y tarea','Fecha de verificación','Datos pendientes y permisos necesarios'];
+const gaps=['Falta comprobar si ambas instituciones identifican la interrupción de estudios con criterios comparables.','La matrícula registrada no permite determinar qué barreras hay en las aulas virtuales.','Falta medir los tiempos de devolución y la utilidad de los comentarios en ambas instituciones.','El acceso a internet no mide la capacidad para comprobar fuentes sugeridas por IA.'];
+function ficha(i){
+const a=Array(labels.length).fill(''),card=document.querySelectorAll('#comparar .mesa article')[i];
+if(card){a[0]=card.querySelector('h3').textContent.split(' · ')[1];a[1]=card.querySelector('strong').textContent;a[8]=gaps[i]}
+else a[0]='Alternativa '+(i+1);
+return {a,v:['','','','']}}
+let data={items:[0,1,2,3].map(ficha),chosen:'',notes:notes.map(()=>'')},idx=0;
+try{const old=JSON.parse(localStorage.getItem(key));if(old?.items?.length)data=old}catch{}
+function persist(){try{localStorage.setItem(key,JSON.stringify(data));el('status').textContent='Borrador guardado solo en este navegador y dispositivo. Descarguen el acta para compartirla.'}catch{el('status').textContent='Sin almacenamiento local. Descarguen el acta antes de salir.'}}
+function ir(id){el(id).scrollIntoView({block:'start'})}
+function abrir(i=idx){idx=i;draw();el('tab-taller').click()}
+function nuevo(){data.items.push(ficha(data.items.length));persist();abrir(data.items.length-1);el('fields').querySelector('input').select()}
+function title(i){return (i+1)+' · '+(data.items[i].a[0].trim()||'Sin título')}
+function fields(id,names,values){
+const root=el(id);root.replaceChildren();
+names.forEach((n,j)=>{const label=document.createElement('label'),x=document.createElement(id==='fields'&&j===0||n.startsWith('Fecha')?'input':'textarea');if(n.startsWith('Fecha'))x.type='date';x.rows=3;x.value=values[j];x.oninput=()=>{values[j]=x.value;if(id==='fields'&&!j)matrix();persist()};label.append(n,x);root.append(label)})}
+function score(v){return v.every(Boolean)?v.reduce((a,b)=>a+Number(b),0)+'/12':'Pendiente'}
+function matrix(){
+el('pick').replaceChildren();el('chosen').replaceChildren(new Option('Pendiente de consenso',''));el('rows').replaceChildren();
+data.items.forEach((item,i)=>{
+for(const id of ['pick','chosen'])el(id).add(new Option(title(i),String(i)));
+const r=el('rows').insertRow(),h=document.createElement('th');h.scope='row';h.textContent=title(i);r.append(h);
+item.v.forEach((v,j)=>{const x=document.createElement('select');x.setAttribute('aria-label',title(i)+' · '+el('matriz').querySelectorAll('thead th')[j+1].textContent);for(const q of ['','1','2','3'])x.add(new Option(q||'—',q));x.value=v;x.onchange=()=>{item.v[j]=x.value;r.lastChild.textContent=score(item.v);persist()};r.insertCell().append(x)});
+r.insertCell().textContent=score(item.v)});
+el('pick').value=String(idx);el('chosen').value=data.chosen}
+function draw(){matrix();fields('fields',labels,data.items[idx].a)}
+el('pick').onchange=e=>{idx=Number(e.target.value);draw()};
+el('chosen').onchange=e=>{data.chosen=e.target.value;persist()};
+function list(names,vals){return names.map((n,i)=>n+' · '+(vals[i].trim()||'Pendiente')).join('\n')}
+el('save').onclick=()=>{
+const txt=['UTMACH – UNEMI | Área 1 · Educación de calidad y formación humana | ODS 4','ACUERDOS','Prioridad · '+(data.chosen===''?'Pendiente':title(+data.chosen)),list(notes,data.notes),'MATRIZ INTERNA · Escala de 1 a 3 por criterio. Sin equivalencia con la rúbrica oficial.','Problema | Evidencia conjunta | Relevancia e inclusión | Viabilidad | Tecnología e IA | Total',...data.items.map((o,i)=>[title(i),...o.v.map(v=>v||'—'),score(o.v)].join(' | ')),'FICHAS PRELIMINARES',...data.items.map((o,i)=>title(i)+'\n'+list(labels,o.a))].join('\n\n');
+const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff',txt],{type:'text/plain;charset=utf-8'}));a.download='Acta-Area1-UTMACH-UNEMI.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
+draw();fields('notes',notes,data.notes);persist()
+</script></body></html>
